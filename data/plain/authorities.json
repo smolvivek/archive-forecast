@@ -1,0 +1,52 @@
+{
+  "Première Vision": {
+    "name": "Première Vision",
+    "tier": "authority",
+    "credential": "The big Paris trade fair where clothing makers show next season’s fabrics. The world’s largest, founded in 1973."
+  },
+  "Heuritech": {
+    "name": "Heuritech",
+    "tier": "authority",
+    "credential": "A Paris company that uses AI to spot trends in social-media photos. Luxury fashion houses use it."
+  },
+  "Trendalytics": {
+    "name": "Trendalytics",
+    "tier": "authority",
+    "credential": "A company that tracks what shoppers search for and buy online, used by fashion and retail brands."
+  },
+  "FashionUnited": {
+    "name": "FashionUnited",
+    "tier": "authority",
+    "credential": "A news site for the fashion industry, based in Amsterdam since 1999."
+  },
+  "W Magazine": {
+    "name": "W Magazine",
+    "tier": "authority",
+    "credential": "A well-known fashion magazine, started in 1972 by the publisher of Women’s Wear Daily."
+  },
+  "T-Fashion Runway Index": {
+    "name": "T-Fashion",
+    "tier": "supporting",
+    "credential": "A small AI company that counts what appears on runways. We couldn’t verify how it counts, so treat its percentages as its own measurement."
+  },
+  "Marie Claire": {
+    "name": "Marie Claire",
+    "tier": "authority",
+    "credential": "A well-known women’s fashion and lifestyle magazine."
+  },
+  "Who What Wear": {
+    "name": "Who What Wear",
+    "tier": "authority",
+    "credential": "A popular fashion website covering celebrity style and trends."
+  },
+  "Dazed": {
+    "name": "Dazed",
+    "tier": "authority",
+    "credential": "A London fashion and culture magazine."
+  },
+  "The Hollywood Reporter": {
+    "name": "The Hollywood Reporter",
+    "tier": "authority",
+    "credential": "A long-running entertainment-industry magazine and news site."
+  }
+}

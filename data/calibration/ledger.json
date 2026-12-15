@@ -1,0 +1,176 @@
+{
+  "entries": [
+    {
+      "forecastId": "maximalism:FW27-28:2026-12",
+      "attribute": "maximalism",
+      "horizon": "12M",
+      "targetSeasons": [
+        "FW27-28"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "PEAK",
+      "predictedMomentum": 80,
+      "confidenceAtForecast": 0.73,
+      "signalTypes": [
+        "EDITORIAL",
+        "RETAIL_TELEMETRY",
+        "RUNWAY_DATA"
+      ],
+      "windowOpensOn": "2027-07-01",
+      "windowClosesOn": "2028-01-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    },
+    {
+      "forecastId": "sheer:SS27:2026-12",
+      "attribute": "sheer",
+      "horizon": "6M",
+      "targetSeasons": [
+        "SS27"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "INSUFFICIENT",
+      "predictedMomentum": null,
+      "confidenceAtForecast": 0.65,
+      "signalTypes": [
+        "EDITORIAL",
+        "TEXTILE_MILL"
+      ],
+      "windowOpensOn": "2027-02-01",
+      "windowClosesOn": "2027-07-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    },
+    {
+      "forecastId": "skirts:SS27:2026-12",
+      "attribute": "skirts",
+      "horizon": "6M",
+      "targetSeasons": [
+        "SS27"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "RISING",
+      "predictedMomentum": 78,
+      "confidenceAtForecast": 0.76,
+      "signalTypes": [
+        "EDITORIAL",
+        "RETAIL_TELEMETRY",
+        "RUNWAY_DATA"
+      ],
+      "windowOpensOn": "2027-02-01",
+      "windowClosesOn": "2027-07-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    },
+    {
+      "forecastId": "tailored-pants:SS27:2026-12",
+      "attribute": "tailored-pants",
+      "horizon": "6M",
+      "targetSeasons": [
+        "SS27"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "RISING",
+      "predictedMomentum": 82,
+      "confidenceAtForecast": 0.72,
+      "signalTypes": [
+        "EDITORIAL",
+        "RUNWAY_DATA",
+        "TEXTILE_MILL"
+      ],
+      "windowOpensOn": "2027-02-01",
+      "windowClosesOn": "2027-07-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    },
+    {
+      "forecastId": "velvet-satin:FW27-28:2026-12",
+      "attribute": "velvet-satin",
+      "horizon": "12M",
+      "targetSeasons": [
+        "FW27-28"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "EMERGENT",
+      "predictedMomentum": 80,
+      "confidenceAtForecast": 0.58,
+      "signalTypes": [
+        "EDITORIAL",
+        "TEXTILE_MILL"
+      ],
+      "windowOpensOn": "2027-07-01",
+      "windowClosesOn": "2028-01-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    },
+    {
+      "forecastId": "violet:FW27-28:2026-12",
+      "attribute": "violet",
+      "horizon": "12M",
+      "targetSeasons": [
+        "FW27-28"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "EMERGENT",
+      "predictedMomentum": 80,
+      "confidenceAtForecast": 0.58,
+      "signalTypes": [
+        "EDITORIAL",
+        "TEXTILE_MILL"
+      ],
+      "windowOpensOn": "2027-07-01",
+      "windowClosesOn": "2028-01-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    },
+    {
+      "forecastId": "volume-light:FW27-28:2026-12",
+      "attribute": "volume-light",
+      "horizon": "12M",
+      "targetSeasons": [
+        "FW27-28"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "EMERGENT",
+      "predictedMomentum": 80,
+      "confidenceAtForecast": 0.58,
+      "signalTypes": [
+        "EDITORIAL",
+        "TEXTILE_MILL"
+      ],
+      "windowOpensOn": "2027-07-01",
+      "windowClosesOn": "2028-01-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    },
+    {
+      "forecastId": "white:SS27:2026-12",
+      "attribute": "white",
+      "horizon": "6M",
+      "targetSeasons": [
+        "SS27"
+      ],
+      "snapshotDate": "2026-12-14",
+      "predictedStage": "RISING",
+      "predictedMomentum": 75,
+      "confidenceAtForecast": 0.72,
+      "signalTypes": [
+        "EDITORIAL",
+        "RUNWAY_DATA",
+        "TEXTILE_MILL"
+      ],
+      "windowOpensOn": "2027-02-01",
+      "windowClosesOn": "2027-07-31",
+      "outcome": "PENDING",
+      "outcomeEvidence": null,
+      "closedOn": null
+    }
+  ]
+}

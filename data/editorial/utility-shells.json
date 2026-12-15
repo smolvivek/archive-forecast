@@ -1,0 +1,688 @@
+{
+  "slug": "utility-shells",
+  "indexNumber": "09",
+  "attribute": "utility-shells",
+  "trendName": "THE WEATHERPROOF JACKET",
+  "oneLineHook": "Light, weather-ready jackets are moving from the trail to the commute.",
+  "category": "FABRIC",
+  "audience": "ALL",
+  "seasons": [
+    "SS27",
+    "FW27-28"
+  ],
+  "genres": [
+    "OUTDOOR & UTILITY",
+    "WEEKEND STREET",
+    "STREETWEAR",
+    "EVERYDAY WEAR",
+    "AIRPORT FASHION"
+  ],
+  "status": "RUNWAY_OBSERVED",
+  "thesis": "Première Vision pairs high-performance fabric with “chic, functional urban outdoor wear”, SS27 menswear coverage points to cargo, ripstop and hiking pieces, and Heuritech’s FW27-28 edit lists windbreakers at +12% for womenswear.",
+  "looks": [
+    {
+      "id": "utility-shells-1",
+      "lookCode": "LOOK 01 // OUTDOOR",
+      "title": "Bright shell, black leggings, mountain light",
+      "genres": [
+        "OUTDOOR & UTILITY",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Karsten Winegeart / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/hQqzDqxvycg",
+      "photographerUrl": "https://unsplash.com/@_karsten",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "One bright shell is the whole outfit: keep everything under it quiet.",
+        "Zip it to the chin when the wind picks up; the hood folds away when it doesn't.",
+        "Pair it with plain dark trousers so it works in town as well as on a trail."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Bright blue hooded shell",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A zip jacket like this is what you wear for a surprise shower: light, and it packs small.",
+          "xPercent": 55,
+          "yPercent": 60
+        },
+        {
+          "number": "02",
+          "itemName": "Zip-up collar",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Check that the collar zips high enough to cover your chin.",
+          "xPercent": 40,
+          "yPercent": 48
+        },
+        {
+          "number": "03",
+          "itemName": "Plain black bottoms",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Dark and simple, so the jacket does the talking.",
+          "xPercent": 48,
+          "yPercent": 92
+        }
+      ],
+      "caption": "One bright shell is the outfit: keep what’s under it quiet."
+    },
+    {
+      "id": "utility-shells-2",
+      "lookCode": "LOOK 02 // STREET",
+      "title": "Long brown parka, cuffed trousers, flat sneakers",
+      "genres": [
+        "OUTDOOR & UTILITY",
+        "STREETWEAR",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-2.jpg",
+      "width": 1100,
+      "height": 1661,
+      "photographerCredit": "Bogdan Preda / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/6Bkvp5jpeFk",
+      "photographerUrl": "https://unsplash.com/@thedevilwearspreda",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A long, roomy coat over slim, cuffed trousers keeps the shape easy to read.",
+        "Stay in one earthy colour family, from coat to trouser to shoe.",
+        "Flat sneakers and a beanie make a long coat feel casual, not dressy."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Beanie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A snug knit hat balances a big coat.",
+          "xPercent": 36,
+          "yPercent": 22
+        },
+        {
+          "number": "02",
+          "itemName": "Long belted parka",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The belt lets you cinch it in or leave it loose.",
+          "xPercent": 35,
+          "yPercent": 42
+        },
+        {
+          "number": "03",
+          "itemName": "Cuffed trousers and flat sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A turned-up cuff shows off the shoe.",
+          "xPercent": 30,
+          "yPercent": 84
+        }
+      ],
+      "caption": "A long, roomy coat over slim, cuffed trousers."
+    },
+    {
+      "id": "utility-shells-3",
+      "lookCode": "LOOK 03 // STREET",
+      "title": "High-collar black jacket from behind",
+      "genres": [
+        "STREETWEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-3.jpg",
+      "width": 1100,
+      "height": 1771,
+      "photographerCredit": "Bogdan Preda / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/_19YVmGgHbM",
+      "photographerUrl": "https://unsplash.com/@thedevilwearspreda",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A high collar does the work of a scarf on a cold commute.",
+        "Choose a matte, dark jacket; it goes with nearly everything.",
+        "Add a beanie in a similar tone for a head-to-toe look."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Knit beanie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Matches the jacket's dark, matte look.",
+          "xPercent": 46,
+          "yPercent": 31
+        },
+        {
+          "number": "02",
+          "itemName": "High zip collar",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Stands up around the neck for wind cover.",
+          "xPercent": 46,
+          "yPercent": 41
+        },
+        {
+          "number": "03",
+          "itemName": "Boxy two-tone jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Roomy through the shoulders; panels give it shape.",
+          "xPercent": 47,
+          "yPercent": 73
+        }
+      ],
+      "caption": "A high collar does the job of a scarf on a cold commute."
+    },
+    {
+      "id": "utility-shells-4",
+      "lookCode": "LOOK 04 // STREET",
+      "title": "Layered long jacket over loose trousers",
+      "genres": [
+        "STREETWEAR",
+        "OUTDOOR & UTILITY",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-4.jpg",
+      "width": 1100,
+      "height": 1661,
+      "photographerCredit": "Bogdan Preda / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/EwPefPryn-I",
+      "photographerUrl": "https://unsplash.com/@thedevilwearspreda",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Layer long over short: a long jacket over a plain tee and loose trousers.",
+        "Keep colours muted and close together; texture does the rest.",
+        "Finish with simple, low-profile shoes."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Long open jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn open, it frames the layers underneath.",
+          "xPercent": 50,
+          "yPercent": 48
+        },
+        {
+          "number": "02",
+          "itemName": "Loose trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Relaxed through the leg, with a plain hem.",
+          "xPercent": 53,
+          "yPercent": 73
+        },
+        {
+          "number": "03",
+          "itemName": "Low-profile shoes",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Clean and flat, so the outfit stays easy.",
+          "xPercent": 50,
+          "yPercent": 89
+        }
+      ],
+      "caption": "Layer long over short: a long jacket over a plain tee."
+    },
+    {
+      "id": "utility-shells-5",
+      "lookCode": "LOOK 05 // STREET",
+      "title": "Olive cargo joggers, black crop tee, cap",
+      "genres": [
+        "STREETWEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-5.jpg",
+      "width": 1100,
+      "height": 1648,
+      "photographerCredit": "Napat Saeng / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/Nt0hNFMGbxM",
+      "photographerUrl": "https://unsplash.com/@napats",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pockets plus a cropped tee is the streetwear formula.",
+        "Pick joggers that taper at the ankle.",
+        "Dark sneakers keep it technical."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black cap",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Low profile.",
+          "xPercent": 44,
+          "yPercent": 14
+        },
+        {
+          "number": "02",
+          "itemName": "Olive cargo joggers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Side pockets, drawcord hem.",
+          "xPercent": 50,
+          "yPercent": 62
+        },
+        {
+          "number": "03",
+          "itemName": "Dark running sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Chunky sole.",
+          "xPercent": 52,
+          "yPercent": 90
+        }
+      ],
+      "caption": "Pockets plus a cropped tee is the streetwear formula."
+    },
+    {
+      "id": "utility-shells-6",
+      "lookCode": "LOOK 06 // STREET",
+      "title": "Green shell jacket, loose cargo pants, kicking out",
+      "genres": [
+        "STREETWEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-6.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Tuan anh Le / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/UmxUs4QFhtQ",
+      "photographerUrl": "https://unsplash.com/@ad2525132598",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Match jacket and cargos in one colour family.",
+        "Roomy pants give you range.",
+        "Sneakers with a thick sole."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Green shell jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Light and slightly boxy.",
+          "xPercent": 35,
+          "yPercent": 38
+        },
+        {
+          "number": "02",
+          "itemName": "Loose cargo pants",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Large pockets.",
+          "xPercent": 45,
+          "yPercent": 62
+        },
+        {
+          "number": "03",
+          "itemName": "Sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Black with a thick sole.",
+          "xPercent": 78,
+          "yPercent": 57
+        }
+      ],
+      "caption": "Match your jacket and cargo pants in one colour family."
+    },
+    {
+      "id": "utility-shells-7",
+      "lookCode": "LOOK 07 // COLD",
+      "title": "Olive quilted puffer, jeans",
+      "genres": [
+        "EVERYDAY WEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-7.jpg",
+      "width": 1100,
+      "height": 1467,
+      "photographerCredit": "Carlos Andres Gomez / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/m3RxZs9TsO4",
+      "photographerUrl": "https://unsplash.com/@carlosandres11",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A quilted puffer is the easiest layer for cold days.",
+        "Dark jeans keep it simple.",
+        "Zip it up for warmth."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Quilted puffer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Padded in horizontal lines.",
+          "xPercent": 46,
+          "yPercent": 56
+        },
+        {
+          "number": "02",
+          "itemName": "Stand-up collar",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Keeps the wind off.",
+          "xPercent": 45,
+          "yPercent": 40
+        },
+        {
+          "number": "03",
+          "itemName": "Straight jeans",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Dark and plain.",
+          "xPercent": 50,
+          "yPercent": 90
+        }
+      ],
+      "caption": "A quilted puffer is the easiest layer for cold days."
+    },
+    {
+      "id": "utility-shells-8",
+      "lookCode": "LOOK 08 // CITY",
+      "title": "Tan hooded jacket from behind, city skyline",
+      "genres": [
+        "EVERYDAY WEAR",
+        "OUTDOOR & UTILITY",
+        "AIRPORT FASHION"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-8.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Zac Gudakov / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/NPXU53-Ks6c",
+      "photographerUrl": "https://unsplash.com/@zacgudakov",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A hooded jacket in tan goes with every colour.",
+        "Pick a lightweight cloth so you can carry it.",
+        "Perfect for a layover or a rainy commute."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Hood",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Lies flat when down.",
+          "xPercent": 48,
+          "yPercent": 30
+        },
+        {
+          "number": "02",
+          "itemName": "Tan jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Water-resistant look, plain.",
+          "xPercent": 48,
+          "yPercent": 55
+        },
+        {
+          "number": "03",
+          "itemName": "Hem",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Ends at the hip.",
+          "xPercent": 50,
+          "yPercent": 75
+        }
+      ],
+      "caption": "A tan hooded jacket goes with every colour."
+    },
+    {
+      "id": "utility-shells-9",
+      "lookCode": "LOOK 09 // TRANSIT",
+      "title": "Off-white hooded puffer, black trousers, in motion",
+      "genres": [
+        "STREETWEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-9.jpg",
+      "width": 1100,
+      "height": 781,
+      "photographerCredit": "Jonny Neuenhagen / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/Q2xGYGSu0Qo",
+      "photographerUrl": "https://unsplash.com/@jonny_neuenhagen",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A pale puffer against dark trousers is a strong shape.",
+        "Wear the hood up for wind and rain.",
+        "Chunky white sneakers."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Hooded puffer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Short and padded.",
+          "xPercent": 49,
+          "yPercent": 40
+        },
+        {
+          "number": "02",
+          "itemName": "Black trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Slim.",
+          "xPercent": 47,
+          "yPercent": 68
+        },
+        {
+          "number": "03",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Chunky.",
+          "xPercent": 50,
+          "yPercent": 92
+        }
+      ],
+      "caption": "A pale puffer against dark trousers makes a strong shape."
+    },
+    {
+      "id": "utility-shells-10",
+      "lookCode": "LOOK 10 // EVERYDAY",
+      "title": "Olive field jacket, white tee, jeans, beanie",
+      "genres": [
+        "STREETWEAR",
+        "EVERYDAY WEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-10.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Toa Heftiba / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/ua9ReZlzcIE",
+      "photographerUrl": "https://unsplash.com/@heftiba",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A worn-in field jacket looks better with age.",
+        "Layer a long white tee underneath.",
+        "Use the big pockets."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black beanie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Fits close.",
+          "xPercent": 54,
+          "yPercent": 19
+        },
+        {
+          "number": "02",
+          "itemName": "Olive field jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Flap pockets, boxy.",
+          "xPercent": 45,
+          "yPercent": 50
+        },
+        {
+          "number": "03",
+          "itemName": "Light jeans",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Faded and loose.",
+          "xPercent": 50,
+          "yPercent": 90
+        }
+      ],
+      "caption": "A worn-in field jacket gets better with age."
+    },
+    {
+      "id": "utility-shells-11",
+      "lookCode": "LOOK 11 // EVERYDAY",
+      "title": "Olive overshirt, khaki wide trousers, white sneakers",
+      "genres": [
+        "EVERYDAY WEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-11.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "lesha tuman / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/FjSyNlb8gWA",
+      "photographerUrl": "https://unsplash.com/@leshatuman",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Stay in olive and khaki for a calm palette.",
+        "Wide trousers and a boxy jacket balance each other.",
+        "White sneakers lighten it."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Olive overshirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Button front.",
+          "xPercent": 68,
+          "yPercent": 42
+        },
+        {
+          "number": "02",
+          "itemName": "Khaki wide trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "High waist, full leg.",
+          "xPercent": 66,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Plain.",
+          "xPercent": 68,
+          "yPercent": 90
+        }
+      ],
+      "caption": "Stay in olive and khaki for a calm palette."
+    },
+    {
+      "id": "utility-shells-12",
+      "lookCode": "LOOK 12 // EVERYDAY",
+      "title": "Green drawstring parka, dark jeans",
+      "genres": [
+        "EVERYDAY WEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-12.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Payton Tuttle / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/S8c_L20xayo",
+      "photographerUrl": "https://unsplash.com/@paytonctuttle",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A drawstring waist shapes a roomy jacket.",
+        "Dark jeans make olive look sharp.",
+        "Zip it to the neck."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Green parka",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Cotton-feel, with pockets.",
+          "xPercent": 35,
+          "yPercent": 48
+        },
+        {
+          "number": "02",
+          "itemName": "Drawstring waist",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Cinches the shape.",
+          "xPercent": 52,
+          "yPercent": 60
+        },
+        {
+          "number": "03",
+          "itemName": "Dark jeans",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Slim.",
+          "xPercent": 50,
+          "yPercent": 85
+        }
+      ],
+      "caption": "A drawstring waist shapes a roomy jacket."
+    },
+    {
+      "id": "utility-shells-13",
+      "lookCode": "LOOK 13 // TRAVEL",
+      "title": "Beige windbreaker, head scarf, leather bag, sneakers",
+      "genres": [
+        "EVERYDAY WEAR",
+        "OUTDOOR & UTILITY",
+        "AIRPORT FASHION"
+      ],
+      "heroImageUrl": "/images/looks/utility-shells-13.jpg",
+      "width": 1100,
+      "height": 1375,
+      "photographerCredit": "Kamyar Ghalamchi / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/vtkaoV5EJVo",
+      "photographerUrl": "https://unsplash.com/@kamyar_gc",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A pale windbreaker over wide trousers is easy to travel in.",
+        "Use a printed scarf for colour.",
+        "A leather bag dresses it up."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Beige windbreaker",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Loose and light.",
+          "xPercent": 46,
+          "yPercent": 50
+        },
+        {
+          "number": "02",
+          "itemName": "Silk head scarf",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Print adds interest.",
+          "xPercent": 52,
+          "yPercent": 27
+        },
+        {
+          "number": "03",
+          "itemName": "Leather bag",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Warm brown.",
+          "xPercent": 60,
+          "yPercent": 77
+        }
+      ],
+      "caption": "A pale windbreaker over wide trousers is easy to travel in."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Nylon, before it was cool.",
+    "quickRead": "The V&A holds an early-1960s anorak in floral-printed nylon jersey knit, sold as part of a ski outfit and worn with red corduroy breeches made by the ski-wear brand Veleda. The V&A notes the breeches blend functionality and style, and calls it a fine example of fashionable 1970s ski wear. Sports gear has been walking into everyday wardrobes for a long time.",
+    "culturalIcons": [
+      "V de V (anorak, early 1960s)",
+      "Michèle Rosier, designer",
+      "Veleda, Paris (ski breeches, c. 1970)"
+    ],
+    "archivalNote": "Victoria and Albert Museum, Acc. T.494:1,2-2000, Ski outfit, early 1960s (anorak) and c. 1970 (breeches), France, nylon, acetate and corduroy."
+  },
+  "artifact": {
+    "title": "Ski outfit",
+    "date": "early 1960s",
+    "accessionNumber": "T.494:1,2-2000",
+    "institution": "Victoria and Albert Museum",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2020MM4037/full/!1200,1200/0/default.jpg",
+    "width": 883,
+    "height": 1200,
+    "objectUrl": "https://collections.vam.ac.uk/item/O47604/",
+    "credit": "© Victoria and Albert Museum, London"
+  },
+  "whyPlain": "The big Paris fabric fair Première Vision is showing high-performance cloth for stylish outdoor wear in the city, Trendalytics says the “Modern Explorer” look leans on smarter cargo pants and ripstop, and AI trend company Heuritech lists windbreakers rising. We haven’t yet found a well-known person wearing this one."
+}

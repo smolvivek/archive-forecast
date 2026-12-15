@@ -1,0 +1,87 @@
+{
+  "keyword": "velvet evening dress",
+  "met": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 84652,
+      "title": "Evening dress",
+      "date": "1898–1900",
+      "accessionNumber": "1976.258.1a, b",
+      "department": "Costume Institute",
+      "culture": "French",
+      "artist": "House of Worth",
+      "medium": "silk",
+      "creditLine": "Gift of Miss Eva Drexel Dahlgren, 1976",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/DT10335.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/84652"
+    }
+  ],
+  "vam": [
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O117691",
+      "title": "'Bosphore' (Bosphorus)",
+      "date": "1956",
+      "accessionNumber": "T.119-1974",
+      "artist": "Christian Dior",
+      "place": "Paris",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2007BM6139/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O117691/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O14009",
+      "title": "Evening dress",
+      "date": "ca. 1925",
+      "accessionNumber": "T.139&A-1967",
+      "artist": "Voisin",
+      "place": "France",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2006AL0563/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O14009/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O117683",
+      "title": "Cygne Noir (Black Swan)",
+      "date": "1949-1950",
+      "accessionNumber": "T.117&A-1974",
+      "artist": "Christian Dior",
+      "place": "Paris",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2007BM6145/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O117683/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O74949",
+      "title": "Evening dress",
+      "date": "1946",
+      "accessionNumber": "T.296-1974",
+      "artist": "Lelong, Lucien",
+      "place": "Paris",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2006AP3285/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O74949/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O144132",
+      "title": "Evening dress",
+      "date": "1953",
+      "accessionNumber": "T.177&A-1974",
+      "artist": "Jacques Fath",
+      "place": "Paris",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2019LY3570/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O144132/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O302947",
+      "title": "Evening dress",
+      "date": "ca. 1911",
+      "accessionNumber": "T.679-1997",
+      "artist": "Emile",
+      "place": "Great Britain",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2021MU7029/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O302947/"
+    }
+  ]
+}

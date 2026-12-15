@@ -1,0 +1,587 @@
+{
+  "slug": "tailored-pants",
+  "indexNumber": "04",
+  "attribute": "tailored-pants",
+  "trendName": "SMART TROUSERS ARE BACK",
+  "oneLineHook": "Sharper, straighter trousers are replacing baggy ones.",
+  "category": "SILHOUETTE",
+  "audience": "MEN",
+  "seasons": [
+    "SS27"
+  ],
+  "genres": [
+    "EVERYDAY WEAR",
+    "WORK & CAFE",
+    "AIRPORT FASHION",
+    "NIGHT OUT",
+    "WEEKEND STREET",
+    "STREETWEAR"
+  ],
+  "status": "RUNWAY_OBSERVED",
+  "thesis": "Tailored pants rise from 35.8% to 42.4% of SS27 menswear looks while loose pants fall from 23.6% to 8.0%.",
+  "looks": [
+    {
+      "id": "tailored-pants-1",
+      "lookCode": "LOOK 01 // CAFE",
+      "title": "Boxy navy jacket, wide trouser, pale tee",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE",
+        "AIRPORT FASHION"
+      ],
+      "heroImageUrl": "/images/looks/tailored-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Mahad Said / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/fashionable-modern-portrait-of-man-in-suit-35209599/",
+      "photographerUrl": "https://www.pexels.com/@mahad-said-2158183023/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Boxy jacket, wide trouser, light tee: three flat planes.",
+        "Keep the trouser fully tailored, with a crease and no stretch.",
+        "Dark-on-dark, one pale layer to lift the face."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Boxy navy jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Shoulder just past the bone.",
+          "xPercent": 48,
+          "yPercent": 42
+        },
+        {
+          "number": "02",
+          "itemName": "Pale tee under",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The one light layer.",
+          "xPercent": 49,
+          "yPercent": 37
+        },
+        {
+          "number": "03",
+          "itemName": "Wide tailored trouser",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Full break at the shoe.",
+          "xPercent": 50,
+          "yPercent": 72
+        }
+      ],
+      "caption": "Boxy jacket, wide trouser, light tee: three simple shapes."
+    },
+    {
+      "id": "tailored-pants-2",
+      "lookCode": "LOOK 02 // CAFE",
+      "title": "Peak-lapel jacket, ribbed tee, black and white",
+      "genres": [
+        "WORK & CAFE",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/tailored-2.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Çağrı KANMAZ / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/black-and-white-urban-fashion-portrait-28464955/",
+      "photographerUrl": "https://www.pexels.com/@cagrikanmaz/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Mix a sharp lapel with a soft ribbed tee.",
+        "Let the trouser carry the length: high rise, long leg.",
+        "Monochrome flatters texture: wool against jersey."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Peak-lapel jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Structured shoulder, relaxed body.",
+          "xPercent": 68,
+          "yPercent": 52
+        },
+        {
+          "number": "02",
+          "itemName": "Ribbed tee",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Jersey against wool.",
+          "xPercent": 60,
+          "yPercent": 55
+        },
+        {
+          "number": "03",
+          "itemName": "Tailored trouser",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Long, straight line.",
+          "xPercent": 65,
+          "yPercent": 86
+        }
+      ],
+      "caption": "Mix a sharp lapel with a soft ribbed tee."
+    },
+    {
+      "id": "tailored-pants-3",
+      "lookCode": "LOOK 03 // WORK",
+      "title": "Crisp white shirt, wide black trousers",
+      "genres": [
+        "WORK & CAFE",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-3.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Christian Agbede / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/EbqBKKoRor4",
+      "photographerUrl": "https://unsplash.com/@chriscreations__",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Tuck a white shirt into high-waisted wide trousers.",
+        "A big leg needs a crisp hem and a straight crease.",
+        "Add one pop of colour, like a bag."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "White shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Crisp, tucked in.",
+          "xPercent": 54,
+          "yPercent": 14
+        },
+        {
+          "number": "02",
+          "itemName": "Red bag",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The single bright note.",
+          "xPercent": 48,
+          "yPercent": 26
+        },
+        {
+          "number": "03",
+          "itemName": "Wide black trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Full leg, falls straight.",
+          "xPercent": 53,
+          "yPercent": 65
+        }
+      ],
+      "caption": "Tuck a white shirt into high-waisted wide trousers."
+    },
+    {
+      "id": "tailored-pants-4",
+      "lookCode": "LOOK 04 // CITY",
+      "title": "Cream double-breasted blazer, relaxed trousers, tote",
+      "genres": [
+        "WORK & CAFE",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-4.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Shin Abbasii / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/Thhie6ZxxG0",
+      "photographerUrl": "https://unsplash.com/@shinshin2000",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Wear a cream blazer open over a tee instead of a shirt.",
+        "Choose trousers a little loose, not skinny.",
+        "A canvas tote makes tailoring casual."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Double-breasted blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn open with a soft shoulder.",
+          "xPercent": 52,
+          "yPercent": 53
+        },
+        {
+          "number": "02",
+          "itemName": "Relaxed trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Easy through the leg.",
+          "xPercent": 52,
+          "yPercent": 72
+        },
+        {
+          "number": "03",
+          "itemName": "Canvas tote",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Casual carry.",
+          "xPercent": 29,
+          "yPercent": 86
+        }
+      ],
+      "caption": "Wear the cream blazer open over a tee, not a shirt."
+    },
+    {
+      "id": "tailored-pants-5",
+      "lookCode": "LOOK 05 // BOLD",
+      "title": "Bold red suit, tie, brown shoes",
+      "genres": [
+        "NIGHT OUT",
+        "WORK & CAFE"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-5.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Brian Lundquist / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/oCxZQsAR3Bc",
+      "photographerUrl": "https://unsplash.com/@bwl667",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "If you go bold, wear the whole suit in one colour.",
+        "Keep the tie quiet: grey or black.",
+        "Brown shoes warm up a red suit."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Red suit jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "One colour, head to toe.",
+          "xPercent": 37,
+          "yPercent": 56
+        },
+        {
+          "number": "02",
+          "itemName": "Straight red trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Matches the jacket exactly.",
+          "xPercent": 37,
+          "yPercent": 75
+        },
+        {
+          "number": "03",
+          "itemName": "Grey tie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Calm against all that red.",
+          "xPercent": 31,
+          "yPercent": 49
+        }
+      ],
+      "caption": "Going bold? Wear the whole suit in one colour."
+    },
+    {
+      "id": "tailored-pants-6",
+      "lookCode": "LOOK 06 // AIRPORT",
+      "title": "Black suit, white shirt, white sneakers",
+      "genres": [
+        "WORK & CAFE",
+        "EVERYDAY WEAR",
+        "AIRPORT FASHION"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-6.jpg",
+      "width": 1100,
+      "height": 1956,
+      "photographerCredit": "Rodrigo Sümmer / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/xz7dupp9vww",
+      "photographerUrl": "https://unsplash.com/@rodsimmer",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A black suit with sneakers is the easiest travel outfit.",
+        "Leave the top button open and skip the tie.",
+        "Roll the cuff so the sneaker shows."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black suit jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Soft shoulders, slightly boxy.",
+          "xPercent": 50,
+          "yPercent": 39
+        },
+        {
+          "number": "02",
+          "itemName": "Tapered trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Stop right at the ankle.",
+          "xPercent": 50,
+          "yPercent": 64
+        },
+        {
+          "number": "03",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Plain leather, clean.",
+          "xPercent": 50,
+          "yPercent": 82
+        }
+      ],
+      "caption": "A black suit with white sneakers is the easiest travel outfit."
+    },
+    {
+      "id": "tailored-pants-7",
+      "lookCode": "LOOK 07 // CAFE",
+      "title": "Black blazer, cropped trousers, plain sneakers",
+      "genres": [
+        "WORK & CAFE",
+        "EVERYDAY WEAR",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-7.jpg",
+      "width": 1100,
+      "height": 1375,
+      "photographerCredit": "Rodrigo Sümmer / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/8RXAS24oixk",
+      "photographerUrl": "https://unsplash.com/@rodsimmer",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Cropped trousers show off the shoe.",
+        "Match blazer and trousers for a quiet two-piece.",
+        "Mix in one worn-in item, like the sneakers."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn with a plain tee.",
+          "xPercent": 50,
+          "yPercent": 32
+        },
+        {
+          "number": "02",
+          "itemName": "Cropped black trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Hem above the ankle.",
+          "xPercent": 50,
+          "yPercent": 63
+        },
+        {
+          "number": "03",
+          "itemName": "Beige sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Soft contrast with the black.",
+          "xPercent": 52,
+          "yPercent": 87
+        }
+      ],
+      "caption": "Cropped trousers show off your shoes."
+    },
+    {
+      "id": "tailored-pants-8",
+      "lookCode": "LOOK 08 // SUIT",
+      "title": "Dark green double-breasted suit",
+      "genres": [
+        "WORK & CAFE",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-8.jpg",
+      "width": 1100,
+      "height": 1375,
+      "photographerCredit": "omid bonyadian / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/nRcrkDqUUOg",
+      "photographerUrl": "https://unsplash.com/@omidbonyadian_",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Dark green is a safe step away from navy.",
+        "Fully button a double-breasted jacket for a sharp line.",
+        "Keep the watch and shirt simple."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Double-breasted jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Strong shoulder, buttoned.",
+          "xPercent": 50,
+          "yPercent": 60
+        },
+        {
+          "number": "02",
+          "itemName": "Lapel",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wide and flat.",
+          "xPercent": 46,
+          "yPercent": 32
+        },
+        {
+          "number": "03",
+          "itemName": "Wristwatch",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The only accessory.",
+          "xPercent": 61,
+          "yPercent": 36
+        }
+      ],
+      "caption": "Dark green is a safe step away from navy."
+    },
+    {
+      "id": "tailored-pants-9",
+      "lookCode": "LOOK 09 // CAFE",
+      "title": "Navy pinstripe jacket, black shirt, grey trousers",
+      "genres": [
+        "WORK & CAFE",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-9.jpg",
+      "width": 1100,
+      "height": 1566,
+      "photographerCredit": "Alireza Esmaeeli / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/Twu-xDzDqGg",
+      "photographerUrl": "https://unsplash.com/@alirezaesmaeeli",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Mix a pinstripe jacket with plain trousers so it stays modern.",
+        "A black shirt underneath keeps it low-key.",
+        "A leather belt and watch finish it."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Pinstripe jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Fine stripe, slightly cropped.",
+          "xPercent": 54,
+          "yPercent": 47
+        },
+        {
+          "number": "02",
+          "itemName": "Black shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Dark and plain.",
+          "xPercent": 50,
+          "yPercent": 40
+        },
+        {
+          "number": "03",
+          "itemName": "Grey trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A softer shade than the jacket.",
+          "xPercent": 52,
+          "yPercent": 82
+        }
+      ],
+      "caption": "Keep the pinstripe on top and the trousers plain."
+    },
+    {
+      "id": "tailored-pants-10",
+      "lookCode": "LOOK 10 // WEEKEND",
+      "title": "Cuffed linen trousers, loafers, white shirt",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-10.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Joel Timothy / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/x4-PSgzshHE",
+      "photographerUrl": "https://unsplash.com/@toeljimothy",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Light linen trousers are the summer version of tailoring.",
+        "Cuff the hem so the loafer shows.",
+        "No socks keeps it breezy."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Cuffed linen trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Soft and creased on purpose.",
+          "xPercent": 40,
+          "yPercent": 60
+        },
+        {
+          "number": "02",
+          "itemName": "Leather loafers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn without socks.",
+          "xPercent": 83,
+          "yPercent": 56
+        },
+        {
+          "number": "03",
+          "itemName": "White shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Sleeves rolled up.",
+          "xPercent": 15,
+          "yPercent": 8
+        }
+      ],
+      "caption": "Light linen trousers are tailoring for hot days."
+    },
+    {
+      "id": "tailored-pants-11",
+      "lookCode": "LOOK 11 // EVERYDAY",
+      "title": "White shirt, slim black trousers, white sneakers, cap",
+      "genres": [
+        "EVERYDAY WEAR",
+        "STREETWEAR"
+      ],
+      "heroImageUrl": "/images/looks/tailored-pants-11.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Santhosh Vaithiyanathan / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/ylHcWlrMlzs",
+      "photographerUrl": "https://unsplash.com/@santoshvaithiyanathan",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A white shirt and black trousers go everywhere.",
+        "White sneakers pull it into the present.",
+        "A cap makes the outfit feel off-duty."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "White shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Crisp but worn loose.",
+          "xPercent": 46,
+          "yPercent": 22
+        },
+        {
+          "number": "02",
+          "itemName": "Black tapered trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Slim from the knee down.",
+          "xPercent": 45,
+          "yPercent": 52
+        },
+        {
+          "number": "03",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Clean and low.",
+          "xPercent": 45,
+          "yPercent": 88
+        }
+      ],
+      "caption": "A white shirt and black trousers go everywhere."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Tailoring is a set of parts.",
+    "quickRead": "The V&A catalogues an “Aesthetic” man's suit of 1880–85: jacket and breeches of brown cotton velvet with silk braid. The museum notes velvet lounge jackets were fashionable and breeches were established for sport and court, but combining them for everyday wear was unconventional. Tailoring has long been a kit of parts to recombine. Li Wei's 2014 indigo silk suit reinterprets the Zhongshan suit.",
+    "culturalIcons": [
+      "Malcolm Hall, England (c. 1975)",
+      "Li Wei, Beijing (2014)"
+    ],
+    "archivalNote": "Victoria and Albert Museum, Acc. T.21:1, 2-2020, Aesthetic man's suit, brown cotton velvet with silk braid, British, 1880–85. Cross-references: V&A T.68-1983 (Malcolm Hall jacket, ca. 1975), V&A FE.156:1, 2-2019 (Li Wei, 2014)."
+  },
+  "artifact": {
+    "title": "Man's suit",
+    "date": "1880 - 1885",
+    "accessionNumber": "T.21:1, 2-2020",
+    "institution": "Victoria and Albert Museum",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2006AL4812/full/!1000,1000/0/default.jpg",
+    "width": 641,
+    "height": 1000,
+    "objectUrl": "https://collections.vam.ac.uk/item/O78371/",
+    "credit": "© Victoria and Albert Museum, London"
+  },
+  "whyPlain": "Timothée Chalamet wore an all-white double-breasted Givenchy suit to the 2026 Oscars. On the runways, tailored trousers rose from 35.8% to 42.4% of men’s looks (counted by T-Fashion), and the big Paris fabric fair Première Vision is showing softer, lighter suiting cloth. Try a creased straight or wide trouser with clean sneakers."
+}

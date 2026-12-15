@@ -1,0 +1,437 @@
+{
+  "slug": "skirts",
+  "indexNumber": "02",
+  "attribute": "skirts",
+  "trendName": "THE SKIRT COMEBACK",
+  "oneLineHook": "Straight skirts have doubled their share of runway looks.",
+  "category": "SILHOUETTE",
+  "audience": "WOMEN",
+  "seasons": [
+    "SS27"
+  ],
+  "genres": [
+    "EVERYDAY WEAR",
+    "WORK & CAFE",
+    "NIGHT OUT",
+    "WEEKEND STREET",
+    "STREETWEAR"
+  ],
+  "status": "RUNWAY_OBSERVED",
+  "thesis": "Straight skirts rise from 5.2% to 10.4% of SS27 womenswear looks, and Prada committed an entire collection to the skirt.",
+  "looks": [
+    {
+      "id": "skirts-1",
+      "lookCode": "LOOK 01 // CAFE",
+      "title": "Slip skirt, black blazer, Paris pavement",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE"
+      ],
+      "heroImageUrl": "/images/looks/skirts-1.jpg",
+      "width": 1100,
+      "height": 1467,
+      "photographerCredit": "Eugenia Remark / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/woman-in-long-evening-dress-and-black-blazer-standing-on-sidewalk-14935632/",
+      "photographerUrl": "https://www.pexels.com/@eugenia-remark-5767088/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pair a fluid long skirt with a structured blazer, one soft, one hard.",
+        "Drop the blazer off the shoulders for the walk, on for the room.",
+        "Flat pointed shoe, no heel: the skirt does the dressing."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black tailored blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn over the shoulders, sleeves empty.",
+          "xPercent": 25,
+          "yPercent": 40
+        },
+        {
+          "number": "02",
+          "itemName": "Long satin-finish skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Bias-cut, falls straight to the ankle.",
+          "xPercent": 45,
+          "yPercent": 72
+        },
+        {
+          "number": "03",
+          "itemName": "Pointed flat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Keeps the line long.",
+          "xPercent": 42,
+          "yPercent": 92
+        }
+      ],
+      "caption": "Soft skirt, structured blazer: one soft, one sharp."
+    },
+    {
+      "id": "skirts-2",
+      "lookCode": "LOOK 02 // NIGHT",
+      "title": "Oversized blazer, satin skirt in motion",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/skirts-2.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Narishsltnv / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/black-and-white-photo-of-a-woman-posing-in-blazer-and-maxi-dress-18435665/",
+      "photographerUrl": "https://www.pexels.com/@narishsltnv-707740635/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Go oversized on top, liquid on the bottom.",
+        "Choose a skirt with weight so it swings rather than clings.",
+        "Monochrome keeps the movement as the point."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Oversized wool-look blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Shoulders wide, sleeves long.",
+          "xPercent": 25,
+          "yPercent": 35
+        },
+        {
+          "number": "02",
+          "itemName": "Bias-cut satin skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The hem carries the motion.",
+          "xPercent": 66,
+          "yPercent": 76
+        },
+        {
+          "number": "03",
+          "itemName": "Gathered hem in hand",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Hold it for the stairs.",
+          "xPercent": 45,
+          "yPercent": 50
+        }
+      ],
+      "caption": "Go roomy on top and liquid on the bottom."
+    },
+    {
+      "id": "skirts-3",
+      "lookCode": "LOOK 03 // EVERYDAY",
+      "title": "Navy blazer over a black mini, retro sneakers",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/skirts-3.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Zulfugar Karimov / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/zkhk2ApDuT0",
+      "photographerUrl": "https://unsplash.com/@zulfugarkarimov",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Throw a roomy blazer over a short skirt for balance.",
+        "Sneakers make a tailored jacket feel casual.",
+        "Stay in navy and black so it all matches."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Oversized navy blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Sleeves a little long on purpose.",
+          "xPercent": 58,
+          "yPercent": 45
+        },
+        {
+          "number": "02",
+          "itemName": "Black mini skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Peeks out below the hem.",
+          "xPercent": 57,
+          "yPercent": 62
+        },
+        {
+          "number": "03",
+          "itemName": "Retro sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Red trim ties in with lipstick or a bag.",
+          "xPercent": 62,
+          "yPercent": 88
+        }
+      ],
+      "caption": "A big blazer balances a short skirt."
+    },
+    {
+      "id": "skirts-4",
+      "lookCode": "LOOK 04 // WORK",
+      "title": "Crisp white shirt, black skirt, small black bag",
+      "genres": [
+        "WORK & CAFE",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/skirts-4.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Zulfugar Karimov / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/WnshpKTSKmE",
+      "photographerUrl": "https://unsplash.com/@zulfugarkarimov",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Leave the shirt open and long over a short black skirt.",
+        "Keep the palette to black and white.",
+        "A small structured bag makes it look put together."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "White cotton shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn open as a light layer.",
+          "xPercent": 40,
+          "yPercent": 47
+        },
+        {
+          "number": "02",
+          "itemName": "Black skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A clean, short line.",
+          "xPercent": 40,
+          "yPercent": 66
+        },
+        {
+          "number": "03",
+          "itemName": "Small black bag",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Carried by the handle.",
+          "xPercent": 30,
+          "yPercent": 86
+        }
+      ],
+      "caption": "An open, long white shirt makes a short skirt easy."
+    },
+    {
+      "id": "skirts-5",
+      "lookCode": "LOOK 05 // CAFE",
+      "title": "Satin midi skirt with a loose dark jacket",
+      "genres": [
+        "WORK & CAFE",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/skirts-5.jpg",
+      "width": 1100,
+      "height": 1464,
+      "photographerCredit": "Farol 106 / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/pnSxWxfVJs8",
+      "photographerUrl": "https://unsplash.com/@farol106",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Satin looks relaxed when you pair it with something rough or oversized.",
+        "Pick a midi length so it moves when you walk.",
+        "Flat sandals keep the dressy skirt in daytime mode."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Loose dark jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn like a coat, off the shoulders a little.",
+          "xPercent": 37,
+          "yPercent": 40
+        },
+        {
+          "number": "02",
+          "itemName": "Black satin midi skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Catches the light but stays quiet.",
+          "xPercent": 47,
+          "yPercent": 72
+        },
+        {
+          "number": "03",
+          "itemName": "Flat sandals",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Simple straps, nothing fancy.",
+          "xPercent": 30,
+          "yPercent": 95
+        }
+      ],
+      "caption": "Satin looks relaxed next to something rough or oversized."
+    },
+    {
+      "id": "skirts-6",
+      "lookCode": "LOOK 06 // EVENING",
+      "title": "Soft knit top with a satin column skirt",
+      "genres": [
+        "WORK & CAFE",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/skirts-6.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Roman Manshin / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/Y8GfBs0Z1Lc",
+      "photographerUrl": "https://unsplash.com/@rmanshin",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Soft knit on top, shine below: texture does the styling.",
+        "A long straight skirt is the easiest silhouette to carry.",
+        "Stay in one colour family, here beige and sand."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Soft knit top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Long sleeves, loose fit.",
+          "xPercent": 55,
+          "yPercent": 47
+        },
+        {
+          "number": "02",
+          "itemName": "Satin column skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Falls straight to the ankle.",
+          "xPercent": 55,
+          "yPercent": 68
+        },
+        {
+          "number": "03",
+          "itemName": "Narrow cuffs",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Sleeves end at the wrist.",
+          "xPercent": 38,
+          "yPercent": 60
+        }
+      ],
+      "caption": "Soft knit on top, shine below: the texture does the styling."
+    },
+    {
+      "id": "skirts-7",
+      "lookCode": "LOOK 07 // WEEKEND",
+      "title": "Bright blue satin skirt, white tank, sneakers",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/skirts-7.jpg",
+      "width": 1100,
+      "height": 1648,
+      "photographerCredit": "Rachel Salles / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/qDHzDrLR94E",
+      "photographerUrl": "https://unsplash.com/@falairachel",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Let one bright skirt be the whole outfit.",
+        "Plain white on top keeps the colour clean.",
+        "White sneakers make satin weekend-friendly."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Blue satin skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Bold colour, fluid fabric.",
+          "xPercent": 58,
+          "yPercent": 58
+        },
+        {
+          "number": "02",
+          "itemName": "White tank",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Simple and fitted.",
+          "xPercent": 75,
+          "yPercent": 39
+        },
+        {
+          "number": "03",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Cleaner than heels for everyday.",
+          "xPercent": 29,
+          "yPercent": 64
+        }
+      ],
+      "caption": "One bright skirt can be the whole outfit."
+    },
+    {
+      "id": "skirts-8",
+      "lookCode": "LOOK 08 // STREET",
+      "title": "Printed split skirt, graphic white tee, slides",
+      "genres": [
+        "STREETWEAR",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/skirts-8.jpg",
+      "width": 1100,
+      "height": 1696,
+      "photographerCredit": "Anna Keibalo / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/eoApP8gRNQI",
+      "photographerUrl": "https://unsplash.com/@anyutakejbalo",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pair a statement tee with a printed skirt in a calm colour.",
+        "Tuck or knot the tee so the waist shows.",
+        "Chunky slides keep it streetwear."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Graphic white tee",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Cropped and boxy.",
+          "xPercent": 30,
+          "yPercent": 50
+        },
+        {
+          "number": "02",
+          "itemName": "Printed split skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Side slit for easy walking.",
+          "xPercent": 30,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "Black slides",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Chunky and sporty.",
+          "xPercent": 30,
+          "yPercent": 89
+        }
+      ],
+      "caption": "A statement tee works with a printed skirt in a calm colour."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Architecture you step into.",
+    "quickRead": "Before the skirt was a garment it was a structure. The Met's American cage crinoline of 1862–63, made by the Worcester Skirt Company in linen and metal, held the hem away from the body on a hoop frame. Everything since is an argument with that silhouette. SS27's answer is the straight line: a skirt with no scaffold at all.",
+    "culturalIcons": [
+      "Worcester Skirt Company (1862–63)",
+      "Edwin Hardy Amies (1947)",
+      "Mary Quant (1966)"
+    ],
+    "archivalNote": "The Metropolitan Museum of Art, Acc. 2009.300.2250, Cage crinoline, 1862–63, Worcester Skirt Company, linen and metal; Brooklyn Museum Costume Collection at The Met. Cross-references: V&A T.236-1984 (Hardy Amies, 1947), V&A T.61-2018 (Mary Quant, 1966)."
+  },
+  "artifact": {
+    "title": "Cage crinoline",
+    "date": "1862–63",
+    "accessionNumber": "2009.300.2250",
+    "institution": "The Metropolitan Museum of Art",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/CP547_CP4.jpg",
+    "width": 2842,
+    "height": 4000,
+    "objectUrl": "https://www.metmuseum.org/art/collection/search/157055",
+    "credit": "Public domain (Met Open Access). Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Brooklyn Museum Collection"
+  },
+  "whyPlain": "Olivia Wilde was pictured this July in an elegant knee-length skirt with flat shoes. On the runways, straight skirts doubled from 5.2% to 10.4% of women’s looks (counted by T-Fashion), and W Magazine reports a whole collection devoted to skirts. Easy start: a straight skirt with a blazer or tee you already own."
+}

@@ -1,0 +1,132 @@
+{
+  "keyword": "white cotton dress",
+  "met": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 82460,
+      "title": "Dress",
+      "date": "ca. 1880",
+      "accessionNumber": "1993.42a, b",
+      "department": "Costume Institute",
+      "culture": "probably American",
+      "artist": "",
+      "medium": "cotton",
+      "creditLine": "Purchase, Irene Lewisohn Trust Gift, 1993",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/DT6976.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/82460"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 80769,
+      "title": "Dress",
+      "date": "ca. 1840",
+      "accessionNumber": "1993.32",
+      "department": "Costume Institute",
+      "culture": "American",
+      "artist": "",
+      "medium": "cotton",
+      "creditLine": "Gift of Richard Martin and Harold Koda, in honor of Cora Ginsburg, 1993",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/DT6974.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/80769"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 82086,
+      "title": "Wedding dress",
+      "date": "ca. 1837",
+      "accessionNumber": "15.149.1a–c",
+      "department": "Costume Institute",
+      "culture": "French",
+      "artist": "",
+      "medium": "cotton",
+      "creditLine": "Gift of Mrs. R. T. Auchmuty, 1915",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/15.149.1a–c_F.JPG",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/82086"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 85161,
+      "title": "Dress",
+      "date": "1872–75",
+      "accessionNumber": "2002.252a, b",
+      "department": "Costume Institute",
+      "culture": "American",
+      "artist": "",
+      "medium": "cotton",
+      "creditLine": "Purchase, Judith and Ira Sommer Gift, 2002",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/DP155264.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/85161"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 80581,
+      "title": "Dress",
+      "date": "ca. 1885",
+      "accessionNumber": "1998.222.2a, b",
+      "department": "Costume Institute",
+      "culture": "American",
+      "artist": "",
+      "medium": "cotton",
+      "creditLine": "Purchase, Gifts from Various Donors, 1998",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/DT4302.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/80581"
+    }
+  ],
+  "vam": [
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O83552",
+      "title": "Dress",
+      "date": "1947",
+      "accessionNumber": "T.236-1984",
+      "artist": "Edwin Hardy Amies",
+      "place": "Great Britain",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2006AN3831/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O83552/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O1461563",
+      "title": "Penny wise",
+      "date": "1966",
+      "accessionNumber": "T.61-2018",
+      "artist": "Mary Quant",
+      "place": "London",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2018LB8959/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O1461563/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O1317205",
+      "title": "dress",
+      "date": "1800-1805",
+      "accessionNumber": "T.19-2016",
+      "artist": "Unknown",
+      "place": "Britain",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2017JX4956/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O1317205/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O125291",
+      "title": "Wedding dress",
+      "date": "1841",
+      "accessionNumber": "T.27-2006",
+      "artist": "Unknown",
+      "place": "England",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2010EE5702/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O125291/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O74251",
+      "title": "Dress",
+      "date": "1805-1810",
+      "accessionNumber": "T.124-1913",
+      "artist": "Unknown",
+      "place": "France",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2006BG1262/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O74251/"
+    }
+  ]
+}

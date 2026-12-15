@@ -1,0 +1,487 @@
+{
+  "slug": "track-set",
+  "indexNumber": "10",
+  "attribute": "track-set",
+  "trendName": "SPORTY JACKETS EVERYWHERE",
+  "oneLineHook": "Track jackets, warm-ups and running shoes are leaving the gym.",
+  "category": "STYLING",
+  "audience": "ALL",
+  "seasons": [
+    "SS27",
+    "FW27-28"
+  ],
+  "genres": [
+    "STREETWEAR",
+    "EVERYDAY WEAR",
+    "GYM & RECOVERY",
+    "OUTDOOR & UTILITY",
+    "WEEKEND STREET"
+  ],
+  "status": "RUNWAY_OBSERVED",
+  "thesis": "SS27 runway coverage keeps returning to the same idea: Miu Miu built looks around warm-up jackets and workout tops, Paris coverage notes track jackets and running shoes, and Heuritech’s FW27-28 edit lists compression zipped tops at +10% for menswear.",
+  "looks": [
+    {
+      "id": "track-set-1",
+      "lookCode": "LOOK 01 // STREET",
+      "title": "Black sweatset and white sneakers, sitting on the kerb",
+      "genres": [
+        "STREETWEAR",
+        "EVERYDAY WEAR",
+        "GYM & RECOVERY"
+      ],
+      "heroImageUrl": "/images/looks/track-set-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Mike Von / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/2UTk-Nip5aM",
+      "photographerUrl": "https://unsplash.com/@thevoncomplex",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A matching sweatset is the simplest outfit there is.",
+        "Keep it all black and add white sneakers.",
+        "Wear it for errands, not just workouts."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black hoodie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Oversized, soft.",
+          "xPercent": 54,
+          "yPercent": 42
+        },
+        {
+          "number": "02",
+          "itemName": "Black sweatpants",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Loose and wide.",
+          "xPercent": 50,
+          "yPercent": 60
+        },
+        {
+          "number": "03",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The only contrast.",
+          "xPercent": 55,
+          "yPercent": 77
+        }
+      ],
+      "caption": "A matching sweat set is the simplest outfit there is."
+    },
+    {
+      "id": "track-set-2",
+      "lookCode": "LOOK 02 // STREET",
+      "title": "Red nylon track jacket and trousers with logo print",
+      "genres": [
+        "STREETWEAR",
+        "GYM & RECOVERY"
+      ],
+      "heroImageUrl": "/images/looks/track-set-2.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "kam myers / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/TRdOPdjKnO8",
+      "photographerUrl": "https://unsplash.com/@adorecreates",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Go full colour in a bright track set.",
+        "Keep the T-shirt white.",
+        "Print down the leg adds a retro feel."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Red track jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Zipped, shiny nylon.",
+          "xPercent": 67,
+          "yPercent": 42
+        },
+        {
+          "number": "02",
+          "itemName": "Red track trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Matching colour.",
+          "xPercent": 67,
+          "yPercent": 75
+        },
+        {
+          "number": "03",
+          "itemName": "Leg print",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Vertical lettering.",
+          "xPercent": 60,
+          "yPercent": 80
+        }
+      ],
+      "caption": "Go all in on colour with a bright track set."
+    },
+    {
+      "id": "track-set-3",
+      "lookCode": "LOOK 03 // STREET",
+      "title": "Red striped track pants under a black gilet",
+      "genres": [
+        "STREETWEAR",
+        "GYM & RECOVERY",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/track-set-3.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Sinitta Leunen / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/24f5AtB5DAA",
+      "photographerUrl": "https://unsplash.com/@sinileunen",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Add a padded gilet to a track set for warmth.",
+        "Red-and-white stripe says retro sport.",
+        "Wear them with black sneakers."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black padded gilet",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Zipped to the chin.",
+          "xPercent": 54,
+          "yPercent": 36
+        },
+        {
+          "number": "02",
+          "itemName": "Striped track trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "White stripe down the leg.",
+          "xPercent": 54,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "Black sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Chunky.",
+          "xPercent": 52,
+          "yPercent": 88
+        }
+      ],
+      "caption": "Add a padded gilet over track pants for warmth."
+    },
+    {
+      "id": "track-set-4",
+      "lookCode": "LOOK 04 // STREET",
+      "title": "Black-and-white colour-block set, cap, sneakers",
+      "genres": [
+        "STREETWEAR",
+        "EVERYDAY WEAR",
+        "GYM & RECOVERY"
+      ],
+      "heroImageUrl": "/images/looks/track-set-4.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Elyas Pasban / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/TKD0nf8nfIM",
+      "photographerUrl": "https://unsplash.com/@elyaspasban",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Colour-block tops look sporty without logos.",
+        "Pick bottoms in the same black.",
+        "Add a cap for the sporty feel."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Cap",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Pale and curved.",
+          "xPercent": 55,
+          "yPercent": 10
+        },
+        {
+          "number": "02",
+          "itemName": "Colour-block top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Black with a white panel.",
+          "xPercent": 52,
+          "yPercent": 35
+        },
+        {
+          "number": "03",
+          "itemName": "Matching trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Loose and wide.",
+          "xPercent": 18,
+          "yPercent": 70
+        }
+      ],
+      "caption": "Colour-block tops feel sporty without any logos."
+    },
+    {
+      "id": "track-set-5",
+      "lookCode": "LOOK 05 // EVERYDAY",
+      "title": "Black tee, olive leggings, sneakers, sunglasses",
+      "genres": [
+        "EVERYDAY WEAR",
+        "GYM & RECOVERY",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/track-set-5.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Zulfugar Karimov / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/60VIA4xYVbw",
+      "photographerUrl": "https://unsplash.com/@zulfugarkarimov",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Leggings work as daywear under a long tee.",
+        "Olive is softer than black.",
+        "Grey sneakers keep it easy."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Oversized black tee",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Long over the hips.",
+          "xPercent": 50,
+          "yPercent": 35
+        },
+        {
+          "number": "02",
+          "itemName": "Olive leggings",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Soft stretch.",
+          "xPercent": 45,
+          "yPercent": 65
+        },
+        {
+          "number": "03",
+          "itemName": "Grey sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Easy and light.",
+          "xPercent": 37,
+          "yPercent": 89
+        }
+      ],
+      "caption": "Leggings work as daywear under a long tee."
+    },
+    {
+      "id": "track-set-6",
+      "lookCode": "LOOK 06 // STREET",
+      "title": "Colour-block racing jackets and cargo trousers",
+      "genres": [
+        "STREETWEAR"
+      ],
+      "heroImageUrl": "/images/looks/track-set-6.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Ocho Artex Media / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/F9lVhIvw1tE",
+      "photographerUrl": "https://unsplash.com/@ochoartex",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Racing jackets are loud, so keep the trousers plain.",
+        "Pockets plus panels is peak streetwear.",
+        "Bright sneakers match the mood."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Colour-block jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Red, yellow and black panels.",
+          "xPercent": 29,
+          "yPercent": 28
+        },
+        {
+          "number": "02",
+          "itemName": "Cargo trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Colour-blocked too.",
+          "xPercent": 30,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "Red sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Matching the jacket.",
+          "xPercent": 22,
+          "yPercent": 78
+        }
+      ],
+      "caption": "Racing jackets are loud, so keep the trousers plain."
+    },
+    {
+      "id": "track-set-7",
+      "lookCode": "LOOK 07 // GYM",
+      "title": "Training set: crop top and shorts mid-workout",
+      "genres": [
+        "GYM & RECOVERY"
+      ],
+      "heroImageUrl": "/images/looks/track-set-7.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Hayley Kim Studios / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/eot-ka5dM7Q",
+      "photographerUrl": "https://unsplash.com/@hayleykimstudios",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pick a supportive crop top you can move in.",
+        "Shorts in black go with every top.",
+        "Flat, grippy trainers for floor work."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Black sports crop top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Compression fit.",
+          "xPercent": 54,
+          "yPercent": 55
+        },
+        {
+          "number": "02",
+          "itemName": "Black shorts",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Short and stretchy.",
+          "xPercent": 52,
+          "yPercent": 73
+        },
+        {
+          "number": "03",
+          "itemName": "Training shoes",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Flat, grippy sole.",
+          "xPercent": 22,
+          "yPercent": 93
+        }
+      ],
+      "caption": "Pick a crop top you can move in."
+    },
+    {
+      "id": "track-set-8",
+      "lookCode": "LOOK 08 // GYM",
+      "title": "Matching rose sports bra and leggings",
+      "genres": [
+        "GYM & RECOVERY",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/track-set-8.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Julia Rekamie / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/Z72YujnOrlY",
+      "photographerUrl": "https://unsplash.com/@juliarekamie",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A matching set is the easiest gym outfit.",
+        "Choose a colour you actually like.",
+        "High waist stays put."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Sports bra",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wide straps for support.",
+          "xPercent": 47,
+          "yPercent": 40
+        },
+        {
+          "number": "02",
+          "itemName": "High-waist band",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Stays in place.",
+          "xPercent": 50,
+          "yPercent": 58
+        },
+        {
+          "number": "03",
+          "itemName": "Rose leggings",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Matte and soft.",
+          "xPercent": 50,
+          "yPercent": 75
+        }
+      ],
+      "caption": "A matching set is the easiest gym outfit."
+    },
+    {
+      "id": "track-set-9",
+      "lookCode": "LOOK 09 // GYM",
+      "title": "Sleeveless tank and lifting belt in the gym",
+      "genres": [
+        "GYM & RECOVERY"
+      ],
+      "heroImageUrl": "/images/looks/track-set-9.jpg",
+      "width": 1100,
+      "height": 1649,
+      "photographerCredit": "John Fornander / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/TAZoUmDqzXk",
+      "photographerUrl": "https://unsplash.com/@johnfo",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A loose tank gives you room to lift.",
+        "Use a belt for heavy sets.",
+        "Dark trousers hide chalk and sweat."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Sleeveless tank",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Cut-away sides.",
+          "xPercent": 47,
+          "yPercent": 38
+        },
+        {
+          "number": "02",
+          "itemName": "Lifting belt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wide and firm.",
+          "xPercent": 47,
+          "yPercent": 56
+        },
+        {
+          "number": "03",
+          "itemName": "Weight plate",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The kit.",
+          "xPercent": 62,
+          "yPercent": 72
+        }
+      ],
+      "caption": "A loose tank gives you room to lift."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "A pink tracksuit from the mid-1970s.",
+    "quickRead": "The V&A holds a tracksuit from the mid-1970s designed in France by Capitol, in pink cotton and acrylic jersey with logos. It was sold in shops as ready-to-wear, not made for athletes. Sportswear has been worn as everyday clothing for a long time; the SS27 runways are the latest chapter.",
+    "culturalIcons": [
+      "Capitol, French designers (mid-1970s)",
+      "Miu Miu, SS27 warm-up jackets and workout tops"
+    ],
+    "archivalNote": "Victoria and Albert Museum, Acc. T.664:1-2000, Tracksuit, mid-1970s, France, pink cotton and acrylic jersey with logos."
+  },
+  "artifact": {
+    "title": "Tracksuit",
+    "date": "mid-1970s",
+    "accessionNumber": "T.664:1-2000",
+    "institution": "Victoria and Albert Museum",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2020MR9961/full/!1200,1200/0/default.jpg",
+    "width": 1200,
+    "height": 836,
+    "objectUrl": "https://collections.vam.ac.uk/item/O48215/",
+    "credit": "© Victoria and Albert Museum, London"
+  },
+  "whyPlain": "Olivia Colman, Emma Corrin and Noah Jupe walked in Miu Miu’s sporty spring 2027 show. AI trend company Heuritech lists zip-up compression tops rising for menswear, and fashion-week coverage from Paris and London reports track jackets, warm-ups and windbreakers on the runways. Wear it with ordinary clothes, not only for workouts."
+}

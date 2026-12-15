@@ -1,0 +1,385 @@
+{
+  "slug": "white",
+  "indexNumber": "01",
+  "attribute": "white",
+  "trendName": "ALL-WHITE OUTFITS",
+  "oneLineHook": "Head-to-toe white, in different textures so it never looks flat.",
+  "category": "COLOR",
+  "audience": "WOMEN",
+  "seasons": [
+    "SS27"
+  ],
+  "genres": [
+    "EVERYDAY WEAR",
+    "WEEKEND STREET",
+    "NIGHT OUT",
+    "WORK & CAFE"
+  ],
+  "status": "RUNWAY_OBSERVED",
+  "thesis": "White is SS27 womenswear's biggest colour mover, and the mills answer with pearly, whitewashed, tone-on-tone surfaces.",
+  "looks": [
+    {
+      "id": "white-1",
+      "lookCode": "LOOK 01 // WEEKEND",
+      "title": "Sleeveless white, side-tie, wide trouser",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/white-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Thang Nguyen / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/stylish-woman-in-modern-white-outfit-outdoors-36006961/",
+      "photographerUrl": "https://www.pexels.com/@chipi1189/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Stay in one white family; vary it by weave, not shade.",
+        "Let one detail break the white: a black ribbon tie works.",
+        "Keep the trouser wide so the top reads as the statement."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Sleeveless layered top, side tie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wear the tie loose so it moves.",
+          "xPercent": 68,
+          "yPercent": 45
+        },
+        {
+          "number": "02",
+          "itemName": "Black tie ribbon",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The one dark line in the outfit.",
+          "xPercent": 80,
+          "yPercent": 72
+        },
+        {
+          "number": "03",
+          "itemName": "Wide white trouser",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Full length, breaks at the shoe.",
+          "xPercent": 58,
+          "yPercent": 88
+        }
+      ],
+      "caption": "Stay in one white family and vary it by texture, not shade."
+    },
+    {
+      "id": "white-2",
+      "lookCode": "LOOK 02 // NIGHT",
+      "title": "Cream pleats and ruffled knit",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/white-2.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Thể Phạm / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/fashion-portrait-of-a-woman-in-white-dress-40159422/",
+      "photographerUrl": "https://www.pexels.com/@phamthe/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pair pleats with a softer knit: texture on texture, no colour.",
+        "Keep shoes sharp and metallic to stop it reading bridal.",
+        "Let the studio-bright white be the whole look; skip jewellery."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Ruffled cream knit top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Push the sleeves up to show the line.",
+          "xPercent": 52,
+          "yPercent": 28
+        },
+        {
+          "number": "02",
+          "itemName": "Pleated mini",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Crisp pleat against soft knit.",
+          "xPercent": 50,
+          "yPercent": 52
+        },
+        {
+          "number": "03",
+          "itemName": "Strappy metallic sandal",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Hard accessory to offset the softness.",
+          "xPercent": 62,
+          "yPercent": 86
+        }
+      ],
+      "caption": "Pleats and a soft knit: texture on texture, no colour."
+    },
+    {
+      "id": "white-3",
+      "lookCode": "LOOK 03 // WEEKEND",
+      "title": "Sleeveless white top, light linen trousers",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/white-3.jpg",
+      "width": 1100,
+      "height": 1290,
+      "photographerCredit": "Margo Evardson / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/HHkqFY_P_V4",
+      "photographerUrl": "https://unsplash.com/@stadinstudio",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Keep the top and trousers a shade apart so the white has depth.",
+        "Choose a loose, breathable weave for warm days.",
+        "Plain sandals or white sneakers finish it."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Sleeveless white top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Loose enough to move, with a clean neckline.",
+          "xPercent": 66,
+          "yPercent": 47
+        },
+        {
+          "number": "02",
+          "itemName": "Light linen trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Pale and relaxed; they should skim, not cling.",
+          "xPercent": 62,
+          "yPercent": 80
+        },
+        {
+          "number": "03",
+          "itemName": "Open collar",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Undone at the neck keeps it easy.",
+          "xPercent": 66,
+          "yPercent": 42
+        }
+      ],
+      "caption": "Keep top and trousers a shade apart so the white has depth."
+    },
+    {
+      "id": "white-4",
+      "lookCode": "LOOK 04 // EVERYDAY",
+      "title": "Oversized white linen shirt, worn long",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WEEKEND STREET"
+      ],
+      "heroImageUrl": "/images/looks/white-4.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Margo Evardson / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/TujD-uf5SSg",
+      "photographerUrl": "https://unsplash.com/@stadinstudio",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Wear it as a shirt-dress over shorts or a swimsuit for a hot day.",
+        "Roll the sleeves to the elbow.",
+        "Button the top button and leave the rest loose."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Oversized linen shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Crinkled linen is part of the charm.",
+          "xPercent": 55,
+          "yPercent": 60
+        },
+        {
+          "number": "02",
+          "itemName": "Rolled sleeve",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "One fold, pushed to the elbow.",
+          "xPercent": 80,
+          "yPercent": 57
+        },
+        {
+          "number": "03",
+          "itemName": "Band collar",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "No lapel, so it sits flat and neat.",
+          "xPercent": 55,
+          "yPercent": 38
+        }
+      ],
+      "caption": "An oversized white shirt works as a dress over shorts."
+    },
+    {
+      "id": "white-5",
+      "lookCode": "LOOK 05 // CITY",
+      "title": "White wide-leg trousers, printed tank",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE"
+      ],
+      "heroImageUrl": "/images/looks/white-5.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Zulfugar Karimov / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/_GBMDC_t7EI",
+      "photographerUrl": "https://unsplash.com/@zulfugarkarimov",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Let the wide trouser be the only big shape in the outfit.",
+        "Add one pattern up top, so the white doesn’t look flat.",
+        "Chunky trainers stop wide legs looking too dressy."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Printed sleeveless top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The only pattern in the look.",
+          "xPercent": 55,
+          "yPercent": 38
+        },
+        {
+          "number": "02",
+          "itemName": "Wide white trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Full leg with a high waist, hem just off the floor.",
+          "xPercent": 55,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "Chunky trainers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Neutral, so they don’t compete.",
+          "xPercent": 55,
+          "yPercent": 93
+        }
+      ],
+      "caption": "Let wide white trousers be the only big shape."
+    },
+    {
+      "id": "white-6",
+      "lookCode": "LOOK 06 // EVENING",
+      "title": "Head-to-toe white set, city evening",
+      "genres": [
+        "EVERYDAY WEAR",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/white-6.jpg",
+      "width": 1100,
+      "height": 1649,
+      "photographerCredit": "Joshua Lawrence / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/GTQ7q6D-6eQ",
+      "photographerUrl": "https://unsplash.com/@orangetiephotography",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A matching set in one white reads as one clean outfit.",
+        "Pale cloth shows up well after dark, so it works at night.",
+        "Carry a bag in a different colour or leave it neutral."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "White boxy jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Straight cut, shoulder just past the bone.",
+          "xPercent": 40,
+          "yPercent": 58
+        },
+        {
+          "number": "02",
+          "itemName": "Wide white trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Same white as the jacket for a one-piece look.",
+          "xPercent": 38,
+          "yPercent": 78
+        },
+        {
+          "number": "03",
+          "itemName": "Shoulder bag",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Hangs at the hip, nothing flashy.",
+          "xPercent": 33,
+          "yPercent": 64
+        }
+      ],
+      "caption": "A matching white set reads as one clean outfit."
+    },
+    {
+      "id": "white-7",
+      "lookCode": "LOOK 07 // WORK",
+      "title": "White blazer over a black tank, windswept",
+      "genres": [
+        "WORK & CAFE",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/white-7.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Zaven Baghdasaryan / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/FPFvN-_U3d4",
+      "photographerUrl": "https://unsplash.com/@zmicaphoto",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "One white layer over black is the easiest way to wear the trend.",
+        "Keep the blazer oversized and unstructured.",
+        "A thin pendant is all the jewellery you need."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Oversized white blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Open and unbuttoned, worn like a light coat.",
+          "xPercent": 22,
+          "yPercent": 72
+        },
+        {
+          "number": "02",
+          "itemName": "Fitted black tank",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The dark base makes the white pop.",
+          "xPercent": 52,
+          "yPercent": 66
+        },
+        {
+          "number": "03",
+          "itemName": "Pendant necklace",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Short and simple.",
+          "xPercent": 50,
+          "yPercent": 50
+        }
+      ],
+      "caption": "One white layer over black is the easiest way to try this."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "The bride was not always in white.",
+    "quickRead": "The Met's French dress of about 1837 is white-on-white: sheer cotton with tone-on-tone embroidery on sleeves and skirt. The V&A's English “wedding dress” of 1841 is cream cotton printed with small coloured motifs. On museum evidence, white was not yet a fixed bridal rule. SS27's white is the older idea: surface, not purity.",
+    "culturalIcons": [
+      "Anonymous English maker, V&A wedding dress (1841)",
+      "Aage Thaarup, white organza daisy hat (early–mid 1960s)"
+    ],
+    "archivalNote": "The Metropolitan Museum of Art, Acc. 15.149.1a–c, Wedding dress, ca. 1837, French, cotton; Gift of Mrs. R. T. Auchmuty, 1915. Cross-references: V&A T.27-2006 (wedding dress, 1841) and V&A T.252-1985 (Aage Thaarup hat)."
+  },
+  "artifact": {
+    "title": "Wedding dress",
+    "date": "ca. 1837",
+    "accessionNumber": "15.149.1a–c",
+    "institution": "The Metropolitan Museum of Art",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/15.149.1a%E2%80%93c_F.JPG",
+    "width": 1383,
+    "height": 2358,
+    "objectUrl": "https://www.metmuseum.org/art/collection/search/82086",
+    "credit": "Public domain (Met Open Access). Gift of Mrs. R. T. Auchmuty, 1915"
+  },
+  "whyPlain": "Daisy Edgar-Jones wore a little white dress in Cannes this May, and Marie Claire says the chicest guests there were all loyal to them. On the runways, white’s share of women’s looks rose from 23.8% to 28.1%, according to runway-counting company T-Fashion. To try it, layer slightly different whites."
+}

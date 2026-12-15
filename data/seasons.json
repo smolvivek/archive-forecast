@@ -1,0 +1,92 @@
+{
+  "note": "Season windows follow the standard fashion calendar and are conventions used for horizon assignment and ledger closing, not measurements. Weights are initial priors; audit_calibration.py multiplies them by learned per-source-type multipliers once outcomes close. upstreamMin: the number of independent TEXTILE_MILL / DESIGNER_INTENT sources a horizon needs before it is scored.",
+  "today_anchor": "computed at run time",
+  "seasons": [
+    {
+      "id": "SS27",
+      "label": "Spring/Summer 2027",
+      "runway": [
+        "2026-06-01",
+        "2026-10-31"
+      ],
+      "retail": [
+        "2027-02-01",
+        "2027-07-31"
+      ],
+      "horizonHint": "6M"
+    },
+    {
+      "id": "FW27-28",
+      "label": "Fall/Winter 2027-28",
+      "runway": [
+        "2027-01-01",
+        "2027-03-31"
+      ],
+      "retail": [
+        "2027-07-01",
+        "2028-01-31"
+      ],
+      "horizonHint": "12M"
+    },
+    {
+      "id": "SS28",
+      "label": "Spring/Summer 2028",
+      "runway": [
+        "2027-06-01",
+        "2027-10-31"
+      ],
+      "retail": [
+        "2028-02-01",
+        "2028-07-31"
+      ],
+      "horizonHint": "24M"
+    }
+  ],
+  "horizons": [
+    "6M",
+    "12M",
+    "24M",
+    "36M_PLUS"
+  ],
+  "minCoverage": 0.3,
+  "weights": {
+    "6M": {
+      "RUNWAY_DATA": 0.3,
+      "RETAIL_TELEMETRY": 0.25,
+      "SEARCH_VELOCITY": 0.2,
+      "TEXTILE_MILL": 0.1,
+      "DESIGNER_INTENT": 0.08,
+      "EDITORIAL": 0.07
+    },
+    "12M": {
+      "RUNWAY_DATA": 0.2,
+      "RETAIL_TELEMETRY": 0.18,
+      "SEARCH_VELOCITY": 0.15,
+      "TEXTILE_MILL": 0.22,
+      "DESIGNER_INTENT": 0.13,
+      "EDITORIAL": 0.12
+    },
+    "24M": {
+      "RUNWAY_DATA": 0.12,
+      "RETAIL_TELEMETRY": 0.12,
+      "SEARCH_VELOCITY": 0.1,
+      "TEXTILE_MILL": 0.34,
+      "DESIGNER_INTENT": 0.18,
+      "EDITORIAL": 0.14
+    },
+    "36M_PLUS": {
+      "RUNWAY_DATA": 0.1,
+      "RETAIL_TELEMETRY": 0.08,
+      "SEARCH_VELOCITY": 0.06,
+      "TEXTILE_MILL": 0.38,
+      "DESIGNER_INTENT": 0.22,
+      "EDITORIAL": 0.16
+    }
+  },
+  "upstreamMin": {
+    "6M": 0,
+    "12M": 0,
+    "24M": 1,
+    "36M_PLUS": 2
+  }
+}

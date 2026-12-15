@@ -1,0 +1,157 @@
+{
+  "keyword": "mauve",
+  "met": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 437042,
+      "title": "The Return to the Fold",
+      "date": "",
+      "accessionNumber": "14.40.816",
+      "department": "European Paintings",
+      "culture": "",
+      "artist": "Anton Mauve",
+      "medium": "Oil on canvas",
+      "creditLine": "Bequest of Benjamin Altman, 1913",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP-23076-001.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/437042"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 437040,
+      "title": "Changing Pasture",
+      "date": "ca. 1880",
+      "accessionNumber": "14.40.810",
+      "department": "European Paintings",
+      "culture": "",
+      "artist": "Anton Mauve",
+      "medium": "Oil on canvas",
+      "creditLine": "Bequest of Benjamin Altman, 1913",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP-22428-001.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/437040"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 339153,
+      "title": "Fishing Boats on the Beach in Winter",
+      "date": "mid to late 19th century",
+      "accessionNumber": "2000.106",
+      "department": "Drawings and Prints",
+      "culture": "",
+      "artist": "Anton Mauve",
+      "medium": "Black chalk, watercolor, some white bodycolor; framing lines in black chalk",
+      "creditLine": "Purchase, Wildenstein & Co. Inc., Susan H. Seidel, and Jill Newhouse Gifts, 2000",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP800942.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/339153"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 347432,
+      "title": "Portrait of Pieter Frederik van Os",
+      "date": "1855",
+      "accessionNumber": "29.93.1",
+      "department": "Drawings and Prints",
+      "culture": "",
+      "artist": "Anton Mauve",
+      "medium": "Graphite; framing lines in graphite",
+      "creditLine": "Gift of Mary W. Tweed, 1929",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP800474.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/347432"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 347433,
+      "title": "Woman pulling a tow rope (recto); Sketch of landscape with figures (verso)",
+      "date": "mid to late 19th century",
+      "accessionNumber": "29.93.2",
+      "department": "Drawings and Prints",
+      "culture": "",
+      "artist": "Anton Mauve",
+      "medium": "Graphite and black chalk",
+      "creditLine": "Gift of Mary W. Tweed, 1929",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP800468.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/347433"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 399579,
+      "title": "Landscape with Women Working in a Field (recto); Sketch of Landscape with Person on a Path (verso)",
+      "date": "19th century",
+      "accessionNumber": "2012.136.505",
+      "department": "Drawings and Prints",
+      "culture": "",
+      "artist": "Anton Mauve",
+      "medium": "Charcoal",
+      "creditLine": "Bequest of Phyllis Massar, 2011",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP-20675-001.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/399579"
+    }
+  ],
+  "vam": [
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O1078507",
+      "title": "Album of 27 Drawings",
+      "date": "Mid-19th century",
+      "accessionNumber": "E.1017-1948",
+      "artist": "Mauve, Anton",
+      "place": "Netherlands",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2012FG0774/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O1078507/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O1278346",
+      "title": "The Woman in Mauve",
+      "date": "ca. 19th century",
+      "accessionNumber": "S.1136-2013",
+      "artist": "Spillane, Daniel",
+      "place": "London",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2014GX4030/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O1278346/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O1246794",
+      "title": "The Woman in Mauve",
+      "date": "ca. late 19th century - early 20th century",
+      "accessionNumber": "S.28-2012",
+      "artist": "Daniel Spillane",
+      "place": "London",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2014GX6218/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O1246794/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O112477",
+      "title": "Swaddled Mauve",
+      "date": "1992",
+      "accessionNumber": "C.15-2005",
+      "artist": "Trim, Judy",
+      "place": "London",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2009CC7133/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O112477/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O528015",
+      "title": "Lys mauve",
+      "date": "early 1924",
+      "accessionNumber": "E.10843-1957",
+      "artist": "Worth, Jean-Charles",
+      "place": "Paris",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2013GR5271/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O528015/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O525848",
+      "title": "L'heure Mauve",
+      "date": "late 1926",
+      "accessionNumber": "E.13010-1957",
+      "artist": "Worth, Jean-Charles",
+      "place": "Paris",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2013GL0279/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O525848/"
+    }
+  ]
+}

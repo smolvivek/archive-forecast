@@ -1,0 +1,157 @@
+{
+  "keyword": "fringe dress",
+  "met": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 81130,
+      "title": "Dress",
+      "date": "1860–65",
+      "accessionNumber": "C.I.69.33.4a–d",
+      "department": "Costume Institute",
+      "culture": "American",
+      "artist": "",
+      "medium": "silk, mother-of-pearl",
+      "creditLine": "Gift of Mary Pierrepont Beckwith, 1969",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/DT447.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/81130"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 157729,
+      "title": "Dress",
+      "date": "ca. 1885",
+      "accessionNumber": "2009.300.2858a–c",
+      "department": "Costume Institute",
+      "culture": "American",
+      "artist": "",
+      "medium": "silk, cotton",
+      "creditLine": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Dorothy L. Tapscott and Gladys L. Campbell, 1962",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/62.97.5a-c_front_CP4.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/157729"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 159542,
+      "title": "Afternoon dress",
+      "date": "ca. 1848",
+      "accessionNumber": "2009.300.954",
+      "department": "Costume Institute",
+      "culture": "British",
+      "artist": "",
+      "medium": "silk",
+      "creditLine": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Augustus Graham School of Design Fund, 1973",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/73.68.1_front_CP4.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/159542"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 86881,
+      "title": "Robe à la française",
+      "date": "ca. 1760",
+      "accessionNumber": "11.60.232a, b",
+      "department": "Costume Institute",
+      "culture": "British",
+      "artist": "",
+      "medium": "silk",
+      "creditLine": "Bequest of Maria P. James, 1910",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/11.60.232_CI62.29.2_178658.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/86881"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 544182,
+      "title": "Statue of the Vizier Iuy",
+      "date": "ca. 1700 B.C.",
+      "accessionNumber": "23.3.37",
+      "department": "Egyptian Art",
+      "culture": "",
+      "artist": "",
+      "medium": "Wood",
+      "creditLine": "Rogers Fund, 1923",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/eg/original/23.3.37_EGDP012879.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/544182"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 159211,
+      "title": "Ensemble",
+      "date": "1869",
+      "accessionNumber": "2009.300.656a–d",
+      "department": "Costume Institute",
+      "culture": "American",
+      "artist": "",
+      "medium": "wool, silk",
+      "creditLine": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Evelyn Eaves and Emma Eaves Alyea in memory of their mother, Elizabeth Predmore Eaves, 1940",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ci/original/40.402a-d_front_CP4.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/159211"
+    }
+  ],
+  "vam": [
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O480433",
+      "title": "Fringe",
+      "date": "ca. 1855",
+      "accessionNumber": "05895(IS)",
+      "artist": "Unknown",
+      "place": "Hyderabad",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2016JF4802/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O480433/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O455283",
+      "title": "Fringe",
+      "date": "ca. 1855-1879",
+      "accessionNumber": "9145(IS)",
+      "artist": "Unknown",
+      "place": "India",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2016JF4801/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O455283/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O319983",
+      "title": "Dress fringe",
+      "date": "1920s",
+      "accessionNumber": "T.219-1985",
+      "artist": "Unknown",
+      "place": "Great Britain",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2019MH4976/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O319983/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O319982",
+      "title": "Dress fringe",
+      "date": "1920s",
+      "accessionNumber": "T.220-1985",
+      "artist": "Unknown",
+      "place": "France",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2019MH4973/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O319982/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O480429",
+      "title": "Fringe",
+      "date": "ca. 1855",
+      "accessionNumber": "05940(IS)",
+      "artist": "Unknown",
+      "place": "Madras",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2016JF5226/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O480429/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O355623",
+      "title": "Dress",
+      "date": "1870-1872",
+      "accessionNumber": "T.46-1937",
+      "artist": "Unknown",
+      "place": "England",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2020MU0391/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O355623/"
+    }
+  ]
+}

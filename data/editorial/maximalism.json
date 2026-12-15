@@ -1,0 +1,339 @@
+{
+  "slug": "maximalism",
+  "indexNumber": "06",
+  "attribute": "maximalism",
+  "trendName": "MORE SPARKLE",
+  "oneLineHook": "Sequins, fringe and feathers: the more, the better.",
+  "category": "STYLING",
+  "audience": "WOMEN",
+  "seasons": [
+    "FW27-28"
+  ],
+  "genres": [
+    "NIGHT OUT",
+    "STREETWEAR",
+    "EVERYDAY WEAR",
+    "WORK & CAFE"
+  ],
+  "status": "FORECAST_PRE_RUNWAY",
+  "thesis": "Decoration is already on a third of Paris SS27 looks, and forecasters read FW27-28 as more, not less.",
+  "looks": [
+    {
+      "id": "maximalism-1",
+      "lookCode": "LOOK 01 // NIGHT",
+      "title": "Metallic mini against a sequin wall",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/maximal-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Astrid Sosa / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/woman-in-a-dress-posing-on-the-background-of-a-sequin-wall-16138669/",
+      "photographerUrl": "https://www.pexels.com/@astrid/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Put the shine on one garment and keep the rest plain.",
+        "Chunky white platforms ground a metallic mini.",
+        "Add one heavy cuff, not a full stack."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Metallic one-shoulder mini",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Foil-finish surface.",
+          "xPercent": 30,
+          "yPercent": 56
+        },
+        {
+          "number": "02",
+          "itemName": "Cuff bracelet",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "One heavy piece.",
+          "xPercent": 68,
+          "yPercent": 41
+        },
+        {
+          "number": "03",
+          "itemName": "White platform boots",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Bulk at the base.",
+          "xPercent": 40,
+          "yPercent": 88
+        }
+      ],
+      "caption": "Shine on one piece and keep everything else plain."
+    },
+    {
+      "id": "maximalism-2",
+      "lookCode": "LOOK 02 // NIGHT",
+      "title": "Shaggy sculptural knit, flared hip",
+      "genres": [
+        "NIGHT OUT",
+        "STREETWEAR"
+      ],
+      "heroImageUrl": "/images/looks/maximal-2.jpg",
+      "width": 1100,
+      "height": 1375,
+      "photographerCredit": "Adedamola Adetoyi / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/stylish-editorial-fashion-in-ilorin-nigeria-32965721/",
+      "photographerUrl": "https://www.pexels.com/@adedamola-adetoyi-503771/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Make texture the maximalism: one shaggy surface, one colour.",
+        "Choose sculptural volume over print.",
+        "Neutral ground, nothing else competing."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Shaggy textured knit top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wide sleeves, fully textured.",
+          "xPercent": 50,
+          "yPercent": 45
+        },
+        {
+          "number": "02",
+          "itemName": "Sculpted flared hip",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The silhouette is the point.",
+          "xPercent": 50,
+          "yPercent": 75
+        },
+        {
+          "number": "03",
+          "itemName": "Braided updo",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Hair as an accessory.",
+          "xPercent": 62,
+          "yPercent": 22
+        }
+      ],
+      "caption": "Texture can be the statement: one shaggy knit, one colour."
+    },
+    {
+      "id": "maximalism-3",
+      "lookCode": "LOOK 03 // DAY",
+      "title": "Purple blouse over a violet sequin skirt",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/maximalism-3.jpg",
+      "width": 1100,
+      "height": 1648,
+      "photographerCredit": "Rachel Salles / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/rrfueHIYzwo",
+      "photographerUrl": "https://unsplash.com/@falairachel",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Match a plain blouse to one colour in the sequins.",
+        "Wear a sparkle skirt in the daytime with a casual top.",
+        "Layered necklaces add to the more-is-more feeling."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Purple blouse",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Loose with gathered sleeves.",
+          "xPercent": 28,
+          "yPercent": 68
+        },
+        {
+          "number": "02",
+          "itemName": "Sequin skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Large discs catch the light.",
+          "xPercent": 60,
+          "yPercent": 90
+        },
+        {
+          "number": "03",
+          "itemName": "Layered necklaces",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Gold chains, stacked.",
+          "xPercent": 46,
+          "yPercent": 52
+        }
+      ],
+      "caption": "Echo one colour from the sequins in a plain top."
+    },
+    {
+      "id": "maximalism-4",
+      "lookCode": "LOOK 04 // STREET",
+      "title": "Oversized white shirt over a sequin skirt, stacked rings",
+      "genres": [
+        "EVERYDAY WEAR",
+        "STREETWEAR",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/maximalism-4.jpg",
+      "width": 1100,
+      "height": 1648,
+      "photographerCredit": "Rachel Salles / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/Dwg2pdZ0YoE",
+      "photographerUrl": "https://unsplash.com/@falairachel",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pair sequins with an everyday cotton shirt.",
+        "Wear the shirt open and long.",
+        "Stack rings and bracelets."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Oversized white shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Print on the sleeve adds fun.",
+          "xPercent": 50,
+          "yPercent": 56
+        },
+        {
+          "number": "02",
+          "itemName": "Sequin skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The glitter piece.",
+          "xPercent": 35,
+          "yPercent": 82
+        },
+        {
+          "number": "03",
+          "itemName": "Stacked rings",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Several on every hand.",
+          "xPercent": 80,
+          "yPercent": 60
+        }
+      ],
+      "caption": "Sparkle looks relaxed next to a worn-in cotton shirt."
+    },
+    {
+      "id": "maximalism-5",
+      "lookCode": "LOOK 05 // STREET",
+      "title": "Cream faux-fur jacket, copper satin top, jeans",
+      "genres": [
+        "STREETWEAR",
+        "EVERYDAY WEAR",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/maximalism-5.jpg",
+      "width": 1100,
+      "height": 1649,
+      "photographerCredit": "Nellie Adamyan / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/J1YzvR1RWvo",
+      "photographerUrl": "https://unsplash.com/@nellie_adamyan",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A fluffy jacket makes jeans look dressed up.",
+        "Copper satin brings warmth.",
+        "Keep the denim loose and simple."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Cream faux-fur jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Soft, boxy, cropped.",
+          "xPercent": 45,
+          "yPercent": 55
+        },
+        {
+          "number": "02",
+          "itemName": "Copper satin top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Shiny against the fluff.",
+          "xPercent": 50,
+          "yPercent": 45
+        },
+        {
+          "number": "03",
+          "itemName": "Straight jeans",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Mid-wash and plain.",
+          "xPercent": 55,
+          "yPercent": 85
+        }
+      ],
+      "caption": "A fluffy jacket makes everyday jeans look dressed up."
+    },
+    {
+      "id": "maximalism-6",
+      "lookCode": "LOOK 06 // STUDIO",
+      "title": "Fur-textured cape coat, bare legs",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/maximalism-6.jpg",
+      "width": 1100,
+      "height": 1375,
+      "photographerCredit": "Happy Face Emoji / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/6GpOki12cdE",
+      "photographerUrl": "https://unsplash.com/@hfestudio",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Make the coat the entire outfit.",
+        "Texture is the trend: wear shaggy, not slick.",
+        "Skip the accessories."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Shaggy cape coat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wide at the shoulder.",
+          "xPercent": 54,
+          "yPercent": 52
+        },
+        {
+          "number": "02",
+          "itemName": "Plain underlayer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Out of sight, out of mind.",
+          "xPercent": 50,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "Flat sandals",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Quiet footwear.",
+          "xPercent": 50,
+          "yPercent": 92
+        }
+      ],
+      "caption": "When the coat is this loud, it is the whole outfit."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Dior's patient embroidery.",
+    "quickRead": "The V&A catalogues Ralph & Russo's Autumn/Winter 2014 dress as grey silk tulle with pearl and crystal embellishment, from a house known for opulent handcrafted work. Dior's 1956 “Bosphore” sheath carries embroidery of gold thread, sequins, pearls and pastes on velvet. Decoration as the main idea has precedent. FW27 returns to it.",
+    "culturalIcons": [
+      "Christian Dior, “Bosphore” (1956)",
+      "House of Worth, black scrollwork on a white silk gown (1898–1900)",
+      "Ralph & Russo (2014)"
+    ],
+    "archivalNote": "Victoria and Albert Museum, Acc. T.241-2019, Dress, grey silk tulle with pearl and crystal embellishment, Ralph & Russo, Autumn/Winter 2014. Cross-references: V&A T.119-1974 (Dior, Bosphore), The Met 1976.258.1a, b (House of Worth, 1898–1900, silk)."
+  },
+  "artifact": {
+    "title": "Dress",
+    "date": "2014",
+    "accessionNumber": "T.241-2019",
+    "institution": "Victoria and Albert Museum",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2014HG4609/full/!1000,1000/0/default.jpg",
+    "width": 667,
+    "height": 1000,
+    "objectUrl": "https://collections.vam.ac.uk/item/O1515269/",
+    "credit": "© Victoria and Albert Museum, London"
+  },
+  "whyPlain": "Demi Moore and Teyana Taylor were among the stars in feathered gowns at the 2026 Oscars. FashionUnited’s data brief found decoration on 31% of 997 Paris runway looks, and Trendalytics calls maximalism a reaction against corporate minimalism. Try one statement piece with everyday clothes."
+}

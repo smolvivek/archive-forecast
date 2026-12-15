@@ -1,0 +1,434 @@
+{
+  "slug": "sheer",
+  "indexNumber": "03",
+  "attribute": "sheer",
+  "trendName": "SEE-THROUGH LAYERS",
+  "oneLineHook": "Sheer fabric, worn over a tank, a slip or a plain tee.",
+  "category": "FABRIC",
+  "audience": "WOMEN",
+  "seasons": [
+    "SS27"
+  ],
+  "genres": [
+    "NIGHT OUT",
+    "EVERYDAY WEAR",
+    "STREETWEAR",
+    "WORK & CAFE"
+  ],
+  "status": "RUNWAY_OBSERVED",
+  "thesis": "Mills and press converge on transparency for SS27: airy silks, nylon organzas and sheer layering over the body.",
+  "looks": [
+    {
+      "id": "sheer-1",
+      "lookCode": "LOOK 01 // NIGHT",
+      "title": "Backlit organza, ruffled shoulder",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/sheer-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "cottonbro studio / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/a-woman-wearing-see-through-dress-9634963/",
+      "photographerUrl": "https://www.pexels.com/@cottonbro/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Sheer over a solid layer in a close tone: depth, not exposure.",
+        "Choose cloth that moves; backlight shows the weave.",
+        "Keep hair and shoes plain so the fabric leads."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Ruffled sheer layer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wear open over a base layer.",
+          "xPercent": 72,
+          "yPercent": 28
+        },
+        {
+          "number": "02",
+          "itemName": "Organza body",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Reads best moving.",
+          "xPercent": 50,
+          "yPercent": 50
+        },
+        {
+          "number": "03",
+          "itemName": "Flowing hem",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Let it float.",
+          "xPercent": 36,
+          "yPercent": 78
+        }
+      ],
+      "caption": "Sheer over a solid layer in a similar tone gives depth, not exposure."
+    },
+    {
+      "id": "sheer-2",
+      "lookCode": "LOOK 02 // NIGHT",
+      "title": "Veil over ribbed knit",
+      "genres": [
+        "NIGHT OUT",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/sheer-2.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "cottonbro studio / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/woman-behind-a-sheer-fabric-7289112/",
+      "photographerUrl": "https://www.pexels.com/@cottonbro/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Layer sheer over a tactile knit: smooth over ribbed.",
+        "Keep the palette to one pale family.",
+        "Wrap rather than button: let the fabric fall."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Veil layer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Draped, not fitted.",
+          "xPercent": 32,
+          "yPercent": 24
+        },
+        {
+          "number": "02",
+          "itemName": "Ribbed knit base",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Matte texture under the shine.",
+          "xPercent": 58,
+          "yPercent": 64
+        },
+        {
+          "number": "03",
+          "itemName": "Wrapped fold",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "One fold at the neckline.",
+          "xPercent": 52,
+          "yPercent": 38
+        }
+      ],
+      "caption": "Smooth sheer over ribbed knit: the contrast does the work."
+    },
+    {
+      "id": "sheer-3",
+      "lookCode": "LOOK 03 // NIGHT",
+      "title": "Pink organza ruffle blouse, green crushed-velvet trousers",
+      "genres": [
+        "NIGHT OUT",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/sheer-3.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Edward Howell / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/3gE_5SXL75Y",
+      "photographerUrl": "https://unsplash.com/@edwardhowellphotography",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Sheer on top, heavy fabric below: the contrast is the point.",
+        "Let the ruffle be the star and keep the rest simple.",
+        "Pick trousers in a deep colour so the blouse glows."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Floral organza blouse",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "See-through, with a ruffled neck.",
+          "xPercent": 67,
+          "yPercent": 36
+        },
+        {
+          "number": "02",
+          "itemName": "Green velvet trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A dense, soft pile.",
+          "xPercent": 46,
+          "yPercent": 69
+        },
+        {
+          "number": "03",
+          "itemName": "Beaded cuff",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The only accessory.",
+          "xPercent": 77,
+          "yPercent": 79
+        }
+      ],
+      "caption": "Airy on top, heavy below. The contrast is the point."
+    },
+    {
+      "id": "sheer-4",
+      "lookCode": "LOOK 04 // NIGHT",
+      "title": "Blue organza sleeves on a black dress",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/sheer-4.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Shutterbug / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/IV9J0q68kSY",
+      "photographerUrl": "https://unsplash.com/@shutterbug_cn",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A plain black dress with sheer sleeves is an easy party outfit.",
+        "Tie ribbons at the cuff for a touch of fun.",
+        "Keep jewellery light so the sleeves show."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Pale blue organza sleeves",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Tied at the wrist with ribbon.",
+          "xPercent": 22,
+          "yPercent": 55
+        },
+        {
+          "number": "02",
+          "itemName": "Off-the-shoulder ruffle",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Sits wide across the collarbone.",
+          "xPercent": 47,
+          "yPercent": 40
+        },
+        {
+          "number": "03",
+          "itemName": "Black fitted dress",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Quiet base layer.",
+          "xPercent": 45,
+          "yPercent": 70
+        }
+      ],
+      "caption": "Sheer sleeves turn a plain black dress into a party dress."
+    },
+    {
+      "id": "sheer-5",
+      "lookCode": "LOOK 05 // STREET",
+      "title": "Sheer green tee over jeans, belted",
+      "genres": [
+        "STREETWEAR",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/sheer-5.jpg",
+      "width": 1100,
+      "height": 1661,
+      "photographerCredit": "Martín López / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/L2KTPHrOVpM",
+      "photographerUrl": "https://unsplash.com/@martinlpez",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Wear sheer as a layer over a bralette or tank, not as the whole top.",
+        "Pair it with faded denim to keep it casual.",
+        "A plain black belt adds structure."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Sheer green tee",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Short sleeves, see-through mesh.",
+          "xPercent": 50,
+          "yPercent": 52
+        },
+        {
+          "number": "02",
+          "itemName": "Black belt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Marks the waist.",
+          "xPercent": 50,
+          "yPercent": 78
+        },
+        {
+          "number": "03",
+          "itemName": "Light-wash jeans",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Relaxed, slightly baggy.",
+          "xPercent": 50,
+          "yPercent": 91
+        }
+      ],
+      "caption": "Wear sheer as a layer, over a bralette or tank."
+    },
+    {
+      "id": "sheer-6",
+      "lookCode": "LOOK 06 // EVERYDAY",
+      "title": "Sheer printed shirt-dress, belted, by the railings",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE"
+      ],
+      "heroImageUrl": "/images/looks/sheer-6.jpg",
+      "width": 1100,
+      "height": 1468,
+      "photographerCredit": "Egor Komarov / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/qn0qN-CwDsU",
+      "photographerUrl": "https://unsplash.com/@egorkomarov",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A shirt-dress in sheer fabric works over a slip or shorts.",
+        "Belt it to give the loose cut a shape.",
+        "Neutral shoes and bag keep the print in charge."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Sheer shirt-dress",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Long and flowing, with a subtle print.",
+          "xPercent": 43,
+          "yPercent": 70
+        },
+        {
+          "number": "02",
+          "itemName": "Waist belt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Cinches the middle.",
+          "xPercent": 46,
+          "yPercent": 52
+        },
+        {
+          "number": "03",
+          "itemName": "Open hem",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Swings when you walk.",
+          "xPercent": 50,
+          "yPercent": 85
+        }
+      ],
+      "caption": "A sheer shirt-dress works over a slip or shorts."
+    },
+    {
+      "id": "sheer-7",
+      "lookCode": "LOOK 07 // WORK",
+      "title": "Black shift dress, white collar, sheer tights",
+      "genres": [
+        "WORK & CAFE",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/sheer-7.jpg",
+      "width": 1100,
+      "height": 1806,
+      "photographerCredit": "Adrian Balasoiu / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/eptTgNiGHcQ",
+      "photographerUrl": "https://unsplash.com/@abphoto_dot_it",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A white collar makes a plain dress look sharp.",
+        "Sheer black tights are the quiet way to wear the trend.",
+        "Pointed heels finish a monochrome look."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "White collar",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A crisp contrast at the neck.",
+          "xPercent": 48,
+          "yPercent": 20
+        },
+        {
+          "number": "02",
+          "itemName": "Black shift dress",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Short, straight, simple.",
+          "xPercent": 48,
+          "yPercent": 45
+        },
+        {
+          "number": "03",
+          "itemName": "Sheer black tights",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Light and see-through.",
+          "xPercent": 48,
+          "yPercent": 70
+        }
+      ],
+      "caption": "A white collar and sheer tights make a plain dress look sharp."
+    },
+    {
+      "id": "sheer-8",
+      "lookCode": "LOOK 08 // STUDIO",
+      "title": "Embroidered sheer vest, black headband",
+      "genres": [
+        "NIGHT OUT",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/sheer-8.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Metin Ozer / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/P3UAOCqEvcg",
+      "photographerUrl": "https://unsplash.com/@metinozer",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Wear a sheer vest on its own or layered over a tee.",
+        "Light embroidery adds interest without shouting.",
+        "Keep hair and accessories plain."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Embroidered sheer vest",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Buttoned and see-through.",
+          "xPercent": 50,
+          "yPercent": 68
+        },
+        {
+          "number": "02",
+          "itemName": "Black headband",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Close-fitting and plain.",
+          "xPercent": 33,
+          "yPercent": 25
+        },
+        {
+          "number": "03",
+          "itemName": "Open armhole",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Sleeveless for movement.",
+          "xPercent": 38,
+          "yPercent": 52
+        }
+      ],
+      "caption": "Wear a sheer vest on its own or over a tee."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Two colours in one thread.",
+    "quickRead": "The V&A's record on a 1956 sample explains why organza is about motion. Zika Ascher's shot silk organza was woven with a different warp and weft colour, so that “from a distance the fabric looked a single colour, but in motion it shimmered with a second colour.” Ascher made 34 colourways. Sheer cloth shows two things at once: the fabric and what lies under it.",
+    "culturalIcons": [
+      "Zika Ascher / Ascher Ltd (1956)",
+      "Gabrielle Chanel (1939)",
+      "Gina Fratini (1973)"
+    ],
+    "archivalNote": "Victoria and Albert Museum, Acc. T.194F-1988, Dress fabric sample of shot organza, Ascher Ltd., Great Britain, 1956. Cross-references: V&A T.32-1978 (Chanel, SS 1939, silk chiffon), V&A T.64:1, 2-1992 (Gina Fratini, silk chiffon, 1973)."
+  },
+  "artifact": {
+    "title": "Dress fabric",
+    "date": "1956",
+    "accessionNumber": "T.194F-1988",
+    "institution": "Victoria and Albert Museum",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2007BM6282/full/!1000,1000/0/default.jpg",
+    "width": 750,
+    "height": 1000,
+    "objectUrl": "https://collections.vam.ac.uk/item/O1193740/",
+    "credit": "© Victoria and Albert Museum, London"
+  },
+  "whyPlain": "Jennifer Lawrence wore an entirely sheer Givenchy dress to the 2026 Golden Globes. Behind that, the big Paris fabric fair Première Vision is showing airy see-through cloth, and Trendalytics, which tracks what shoppers search for and buy, names “Sheer Appeal” a key story. Wear it as a layer over a tank, a slip or a plain tee."
+}

@@ -1,0 +1,378 @@
+{
+  "slug": "velvet-satin",
+  "indexNumber": "05",
+  "attribute": "velvet-satin",
+  "trendName": "DRESSY FABRICS, EVERY DAY",
+  "oneLineHook": "Velvet, satin and soft wool: formal fabrics for ordinary days.",
+  "category": "FABRIC",
+  "audience": "WOMEN",
+  "seasons": [
+    "FW27-28"
+  ],
+  "genres": [
+    "NIGHT OUT",
+    "WORK & CAFE"
+  ],
+  "status": "FORECAST_PRE_RUNWAY",
+  "thesis": "Première Vision's FW27-28 fabric selection came out silkier and more evening-coded than its own teams expected: satins, crushed velvets and wool blends lead.",
+  "looks": [
+    {
+      "id": "velvet-satin-1",
+      "lookCode": "LOOK 01 // NIGHT",
+      "title": "Black velvet, gold embroidery, high slit",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/velvet-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Kaftan Bindallı / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/model-in-black-velvet-evening-dress-with-slit-and-golden-embroidery-by-the-ancient-temple-18681427/",
+      "photographerUrl": "https://www.pexels.com/@altinduvakmoda/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Let velvet carry the evening: no extra shine.",
+        "One metallic detail line is enough.",
+        "Keep the silhouette column-straight with a long hem."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Gold-embroidered shoulder",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Detail sits on one side only.",
+          "xPercent": 45,
+          "yPercent": 38
+        },
+        {
+          "number": "02",
+          "itemName": "Velvet column with slit",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Slit to mid-thigh, hem to the floor.",
+          "xPercent": 42,
+          "yPercent": 66
+        },
+        {
+          "number": "03",
+          "itemName": "Train hem",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Let it pool.",
+          "xPercent": 72,
+          "yPercent": 90
+        }
+      ],
+      "caption": "Let velvet carry the evening: no extra shine needed."
+    },
+    {
+      "id": "velvet-satin-2",
+      "lookCode": "LOOK 02 // NIGHT",
+      "title": "Black camisole, fringed opera gloves",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/velvet-2.jpg",
+      "width": 1100,
+      "height": 1648,
+      "photographerCredit": "Pitt Rom / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/woman-in-black-evening-dress-and-gloves-19992669/",
+      "photographerUrl": "https://www.pexels.com/@pittrom/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pair a plain camisole with one dramatic accessory.",
+        "Long gloves make a strap dress a formal one.",
+        "Keep the palette to black and skin."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Fringed long glove",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The statement piece.",
+          "xPercent": 22,
+          "yPercent": 25
+        },
+        {
+          "number": "02",
+          "itemName": "Beaded camisole",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Subtle texture on black.",
+          "xPercent": 55,
+          "yPercent": 66
+        },
+        {
+          "number": "03",
+          "itemName": "Drop earring",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Small, metal.",
+          "xPercent": 40,
+          "yPercent": 36
+        }
+      ],
+      "caption": "Pair a plain camisole with one dramatic accessory."
+    },
+    {
+      "id": "velvet-satin-3",
+      "lookCode": "LOOK 03 // NIGHT",
+      "title": "Purple velvet blazer, white top, hoop earrings",
+      "genres": [
+        "NIGHT OUT",
+        "WORK & CAFE"
+      ],
+      "heroImageUrl": "/images/looks/velvet-satin-3.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Bulbul Ahmed / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/7TxP7B2T0Vc",
+      "photographerUrl": "https://unsplash.com/@bulbul252",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A velvet blazer can replace a leather jacket.",
+        "Wear it over something plain and white.",
+        "Large hoops keep it relaxed."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Purple velvet blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Deep colour, soft pile.",
+          "xPercent": 35,
+          "yPercent": 62
+        },
+        {
+          "number": "02",
+          "itemName": "White top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Plain and fitted.",
+          "xPercent": 48,
+          "yPercent": 43
+        },
+        {
+          "number": "03",
+          "itemName": "Hoop earrings",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Big and simple.",
+          "xPercent": 70,
+          "yPercent": 24
+        }
+      ],
+      "caption": "A velvet blazer can stand in for a leather jacket."
+    },
+    {
+      "id": "velvet-satin-4",
+      "lookCode": "LOOK 04 // EVENING",
+      "title": "Black satin gown with a high slit",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/velvet-satin-4.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Knight Duong / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/77iyep3uIjg",
+      "photographerUrl": "https://unsplash.com/@knightduong",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Black satin is formal without being fussy.",
+        "A high slit lets you walk easily.",
+        "Let the fabric be the statement."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Draped satin bodice",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Gathered at the side.",
+          "xPercent": 50,
+          "yPercent": 40
+        },
+        {
+          "number": "02",
+          "itemName": "High slit",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Opens as you walk.",
+          "xPercent": 45,
+          "yPercent": 60
+        },
+        {
+          "number": "03",
+          "itemName": "Strappy heels",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Nude, so the line continues.",
+          "xPercent": 50,
+          "yPercent": 92
+        }
+      ],
+      "caption": "Black satin is formal without being fussy."
+    },
+    {
+      "id": "velvet-satin-5",
+      "lookCode": "LOOK 05 // EVENING",
+      "title": "Blush satin gown with an open back",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/velvet-satin-5.jpg",
+      "width": 1100,
+      "height": 1654,
+      "photographerCredit": "Tamara Bellis / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/X2qRKqLKtg4",
+      "photographerUrl": "https://unsplash.com/@tamarabellis",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Soft pink satin looks bridal-light, not fussy.",
+        "An open back adds drama from behind.",
+        "Keep hair up to show the neckline."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Draped satin gown",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Falls into a long train.",
+          "xPercent": 50,
+          "yPercent": 62
+        },
+        {
+          "number": "02",
+          "itemName": "Open back",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The focal point.",
+          "xPercent": 53,
+          "yPercent": 40
+        },
+        {
+          "number": "03",
+          "itemName": "Train",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Pools on the steps.",
+          "xPercent": 45,
+          "yPercent": 88
+        }
+      ],
+      "caption": "Soft pink satin feels light, not fussy."
+    },
+    {
+      "id": "velvet-satin-6",
+      "lookCode": "LOOK 06 // EVENING",
+      "title": "Red satin dress with a deep V",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/velvet-satin-6.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "FOTOGRAFÍA EDITORIAL / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/_kx6ShhfCvs",
+      "photographerUrl": "https://unsplash.com/@fotografiaeditorial",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A strong red needs no jewellery.",
+        "Satin catches movement, so let it swing.",
+        "Add a thin headband for polish."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Satin V-neck bodice",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wrapped and fitted.",
+          "xPercent": 40,
+          "yPercent": 33
+        },
+        {
+          "number": "02",
+          "itemName": "Full skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Flares as she moves.",
+          "xPercent": 50,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "Side slit",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Adds ease.",
+          "xPercent": 26,
+          "yPercent": 84
+        }
+      ],
+      "caption": "A strong red needs no jewellery."
+    },
+    {
+      "id": "velvet-satin-7",
+      "lookCode": "LOOK 07 // EVENING",
+      "title": "Plum satin gown, beaded bodice",
+      "genres": [
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/velvet-satin-7.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "FOTOGRAFÍA EDITORIAL / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/xAd19rNytdo",
+      "photographerUrl": "https://unsplash.com/@fotografiaeditorial",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Beading on top, plain satin below.",
+        "Deep plum flatters most skin tones.",
+        "A slit adds easy movement."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Beaded bodice",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Detail on top, plain below.",
+          "xPercent": 50,
+          "yPercent": 39
+        },
+        {
+          "number": "02",
+          "itemName": "Satin skirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "A full, floor-length line.",
+          "xPercent": 50,
+          "yPercent": 70
+        },
+        {
+          "number": "03",
+          "itemName": "Slit",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Gives the long skirt movement.",
+          "xPercent": 38,
+          "yPercent": 62
+        }
+      ],
+      "caption": "Beading on top, plain satin below."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Formal cloth as architecture.",
+    "quickRead": "The V&A's Dior “Cygne Noir” is an evening dress of silk satin and velvet from haute couture Autumn/Winter 1949, textiles by Bianchini-Férier. Its very full, heavy skirt has panels of integral silk velvet that create the look of a massive bow. Dior's 1956 “Bosphore” puts embroidery on midnight-blue velvet. FW27's mills reach for the same family of cloth.",
+    "culturalIcons": [
+      "Christian Dior, Autumn/Winter 1949",
+      "Christian Dior, “Bosphore” (1956)"
+    ],
+    "archivalNote": "Victoria and Albert Museum, Acc. T.117&A-1974, Cygne Noir evening dress, silk satin and velvet, Christian Dior, Autumn/Winter 1949; textiles by Bianchini-Férier. Cross-reference: V&A T.119-1974 (Dior, Bosphore, 1956)."
+  },
+  "artifact": {
+    "title": "Cygne Noir (Black Swan)",
+    "date": "1949-1950",
+    "accessionNumber": "T.117&A-1974",
+    "institution": "Victoria and Albert Museum",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2007BM6145/full/!1000,1000/0/default.jpg",
+    "width": 750,
+    "height": 1000,
+    "objectUrl": "https://collections.vam.ac.uk/item/O117683/",
+    "credit": "© Victoria and Albert Museum, London"
+  },
+  "whyPlain": "Odessa A’zion wore a velvet skirt with a fringed, beaded jacket to the 2026 Oscars. For next winter, reporting from the big Paris fabric fair Première Vision says satins and crushed velvets echo formal and evening wear, and forecaster Christine Boland advises sturdy velvet over fake silk. An early call: that season’s runway shows haven’t happened yet."
+}

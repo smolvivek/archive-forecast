@@ -1,0 +1,346 @@
+{
+  "slug": "violet",
+  "indexNumber": "08",
+  "attribute": "violet",
+  "trendName": "PURPLE FOR MEN",
+  "oneLineHook": "Lilac, mauve and plum are moving into men’s wardrobes.",
+  "category": "COLOR",
+  "audience": "MEN",
+  "seasons": [
+    "FW27-28"
+  ],
+  "genres": [
+    "STREETWEAR",
+    "EVERYDAY WEAR",
+    "NIGHT OUT",
+    "GYM & RECOVERY",
+    "WORK & CAFE"
+  ],
+  "status": "FORECAST_PRE_RUNWAY",
+  "thesis": "Première Vision's FW27-28 colour story is violet-led, and the mills report it moving into menswear.",
+  "looks": [
+    {
+      "id": "violet-1",
+      "lookCode": "LOOK 01 // WEEKEND",
+      "title": "Lilac shirt, mauve belted trousers",
+      "genres": [
+        "STREETWEAR",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/violet-1.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Arianna Jadé / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/man-wearing-light-purple-dress-shirt-2896840/",
+      "photographerUrl": "https://www.pexels.com/@viscoseillusion/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Go tonal: lilac shirt, a shade deeper trouser.",
+        "Open the collar, roll the sleeve: relaxed, not corporate.",
+        "Belt in a matching tone."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Lilac open-collar shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Sleeves rolled to the forearm.",
+          "xPercent": 65,
+          "yPercent": 45
+        },
+        {
+          "number": "02",
+          "itemName": "Tonal belt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Same family as the trouser.",
+          "xPercent": 60,
+          "yPercent": 67
+        },
+        {
+          "number": "03",
+          "itemName": "Mauve tailored trouser",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Slightly deeper than the shirt.",
+          "xPercent": 50,
+          "yPercent": 86
+        }
+      ],
+      "caption": "Go tonal: a lilac shirt with a slightly deeper trouser."
+    },
+    {
+      "id": "violet-2",
+      "lookCode": "LOOK 02 // WEEKEND",
+      "title": "Purple velvet blazer, grey flares, white sneakers",
+      "genres": [
+        "STREETWEAR",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/violet-2.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Ksu&Eli Studio / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/a-man-in-purple-suit-and-gray-pants-standing-on-the-street-8915478/",
+      "photographerUrl": "https://www.pexels.com/@ksu-eli-studio-78564297/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Make violet the only colour: grey and white everywhere else.",
+        "Velvet turns a blazer into a night piece.",
+        "White sneakers keep it daytime."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Purple velvet blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The single colour moment.",
+          "xPercent": 38,
+          "yPercent": 40
+        },
+        {
+          "number": "02",
+          "itemName": "Mesh top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Texture under the jacket.",
+          "xPercent": 50,
+          "yPercent": 30
+        },
+        {
+          "number": "03",
+          "itemName": "Grey flared trouser",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Neutral ground.",
+          "xPercent": 50,
+          "yPercent": 70
+        },
+        {
+          "number": "04",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Casual anchor.",
+          "xPercent": 50,
+          "yPercent": 88
+        }
+      ],
+      "caption": "Make purple the only colour and keep the rest grey and white."
+    },
+    {
+      "id": "violet-3",
+      "lookCode": "LOOK 03 // STREET",
+      "title": "Lilac jacket over a lace top, black shorts, boots",
+      "genres": [
+        "STREETWEAR",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/violet-3.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Bruno Ngarukiye / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/q-qR9fXSQzE",
+      "photographerUrl": "https://unsplash.com/@itsbrunoagain",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pair a soft lilac with black leather for contrast.",
+        "Layer a sheer top underneath.",
+        "Boots ground the look."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Lilac jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Open and boxy.",
+          "xPercent": 50,
+          "yPercent": 33
+        },
+        {
+          "number": "02",
+          "itemName": "Black shorts",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Leather-look.",
+          "xPercent": 50,
+          "yPercent": 58
+        },
+        {
+          "number": "03",
+          "itemName": "Black boots",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Chunky and laced.",
+          "xPercent": 50,
+          "yPercent": 88
+        }
+      ],
+      "caption": "Soft lilac and black leather make a good contrast."
+    },
+    {
+      "id": "violet-4",
+      "lookCode": "LOOK 04 // EVERYDAY",
+      "title": "Lilac zip jacket over a black hoodie, stone trousers",
+      "genres": [
+        "EVERYDAY WEAR",
+        "STREETWEAR"
+      ],
+      "heroImageUrl": "/images/looks/violet-4.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Kenzie Wattier / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/GVhdpeXkm4Y",
+      "photographerUrl": "https://unsplash.com/@studiowattier",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Lilac is easier to wear over black.",
+        "Keep trousers warm and neutral.",
+        "Zip the jacket halfway."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Lilac jacket",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Glossy, light.",
+          "xPercent": 25,
+          "yPercent": 58
+        },
+        {
+          "number": "02",
+          "itemName": "Black hoodie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Underlayer.",
+          "xPercent": 46,
+          "yPercent": 53
+        },
+        {
+          "number": "03",
+          "itemName": "Beige trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Warm and plain.",
+          "xPercent": 46,
+          "yPercent": 86
+        }
+      ],
+      "caption": "Lilac is easier to wear over black."
+    },
+    {
+      "id": "violet-5",
+      "lookCode": "LOOK 05 // SPORT",
+      "title": "Violet track top and trousers on the grass",
+      "genres": [
+        "STREETWEAR",
+        "GYM & RECOVERY"
+      ],
+      "heroImageUrl": "/images/looks/violet-5.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Badreddine Farhi / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/U3Q5kLlR1uE",
+      "photographerUrl": "https://unsplash.com/@bvdro",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A matching set in one purple is a confident move.",
+        "Add a dark cap.",
+        "White sneakers brighten it."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Violet zip top",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Half-zip, athletic cut.",
+          "xPercent": 52,
+          "yPercent": 60
+        },
+        {
+          "number": "02",
+          "itemName": "Matching trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Same colour as the top.",
+          "xPercent": 65,
+          "yPercent": 75
+        },
+        {
+          "number": "03",
+          "itemName": "Dark cap",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Anchors the colour.",
+          "xPercent": 52,
+          "yPercent": 31
+        }
+      ],
+      "caption": "A matching set in one purple is a confident move."
+    },
+    {
+      "id": "violet-6",
+      "lookCode": "LOOK 06 // CAFE",
+      "title": "Purple shirt under an argyle sweater vest",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE"
+      ],
+      "heroImageUrl": "/images/looks/violet-6.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Raphael Nast / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/XNI8kOxIr8M",
+      "photographerUrl": "https://unsplash.com/@apollon",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A knit vest over a shirt is the easy smart-casual move.",
+        "Argyle in grey keeps purple calm.",
+        "Wear the collar open."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Argyle knit vest",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Cream, grey and black.",
+          "xPercent": 50,
+          "yPercent": 50
+        },
+        {
+          "number": "02",
+          "itemName": "Purple shirt",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Deep plum.",
+          "xPercent": 82,
+          "yPercent": 55
+        },
+        {
+          "number": "03",
+          "itemName": "Open collar",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "No tie.",
+          "xPercent": 46,
+          "yPercent": 44
+        }
+      ],
+      "caption": "A knit vest over a shirt is the easy smart-casual move."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Mauve, 1856.",
+    "quickRead": "The V&A explains that in the mid-1850s William Perkin discovered dyes could be extracted from coal tar. The first aniline dye was “Perkin's mauve”, followed by other purples, magentas, yellows, blues and pinks, far more intense than natural dyes. A V&A dress of 1870–73 is aniline-purple silk. A V&A dress fabric of about 1860 was made for dresses or waistcoats.",
+    "culturalIcons": [
+      "William Perkin, chemist (mid-1850s)",
+      "W. & C. Morley, London (c. 1860)"
+    ],
+    "archivalNote": "Victoria and Albert Museum, Acc. T.182&A-1914, Wedding dress ensemble, 1870–73, English, aniline-dyed purple silk with bobbin lace. Cross-reference: V&A T.38D-1959 (W. & C. Morley dress fabric, c. 1860, made for dresses or waistcoats)."
+  },
+  "artifact": {
+    "title": "Day dress",
+    "date": "1870-1873",
+    "accessionNumber": "T.182&A-1914",
+    "institution": "Victoria and Albert Museum",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2006AV6113/full/!1000,1000/0/default.jpg",
+    "width": 720,
+    "height": 1000,
+    "objectUrl": "https://collections.vam.ac.uk/item/O13846/",
+    "credit": "© Victoria and Albert Museum, London"
+  },
+  "whyPlain": "An early call, made before next winter’s runway shows. The big Paris fabric fair Première Vision features a “Dusky Violet” colour story gaining ground in menswear, and FashionUnited reports pink and mauve turning gender-neutral. We haven’t yet found a well-known man wearing this one. Easiest first step: one lilac piece over black or neutrals."
+}

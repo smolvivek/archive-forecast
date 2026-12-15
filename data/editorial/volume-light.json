@@ -1,0 +1,339 @@
+{
+  "slug": "volume-light",
+  "indexNumber": "07",
+  "attribute": "volume-light",
+  "trendName": "BIG COATS THAT FEEL LIGHT",
+  "oneLineHook": "Roomy coats and broad shoulders, in fabric that doesn’t weigh you down.",
+  "category": "SILHOUETTE",
+  "audience": "MEN",
+  "seasons": [
+    "FW27-28"
+  ],
+  "genres": [
+    "EVERYDAY WEAR",
+    "OUTDOOR & UTILITY",
+    "AIRPORT FASHION",
+    "WORK & CAFE",
+    "STREETWEAR",
+    "NIGHT OUT"
+  ],
+  "status": "FORECAST_PRE_RUNWAY",
+  "thesis": "FW27-28 menswear is forecast to move volume from legs to shoulders in cloth built to feel light, with performance hidden inside it.",
+  "looks": [
+    {
+      "id": "volume-light-1",
+      "lookCode": "LOOK 01 // COMMUTE",
+      "title": "Long dark overcoat, black and white",
+      "genres": [
+        "EVERYDAY WEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/volume-1.jpg",
+      "width": 1100,
+      "height": 1661,
+      "photographerCredit": "Michael koneckiy / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/young-man-in-a-long-trench-coat-against-the-wall-20122128/",
+      "photographerUrl": "https://www.pexels.com/@michael-koneckiy-461417719/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "A long coat should drop past the knee in one clean plane.",
+        "Under it, keep everything dark and fine-gauge.",
+        "Hands in the pockets: the coat is the silhouette."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Long wool overcoat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Hem below the knee.",
+          "xPercent": 45,
+          "yPercent": 70
+        },
+        {
+          "number": "02",
+          "itemName": "Notch lapel",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Worn open.",
+          "xPercent": 48,
+          "yPercent": 52
+        },
+        {
+          "number": "03",
+          "itemName": "Hand-in-pocket line",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Deep pocket placement.",
+          "xPercent": 38,
+          "yPercent": 68
+        }
+      ],
+      "caption": "A long coat should drop past the knee in one clean line."
+    },
+    {
+      "id": "volume-light-2",
+      "lookCode": "LOOK 02 // AIRPORT",
+      "title": "Open long coat over wide dark trousers",
+      "genres": [
+        "OUTDOOR & UTILITY",
+        "AIRPORT FASHION"
+      ],
+      "heroImageUrl": "/images/looks/volume-2.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Portraits By PB / Pexels",
+      "photoSourceUrl": "https://www.pexels.com/photo/stylish-man-in-long-coat-leaning-on-pillar-outdoors-40546148/",
+      "photographerUrl": "https://www.pexels.com/@pbportraits/",
+      "license": "Pexels License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Wear the coat open, belted at the trouser, not the coat.",
+        "Pair with wide dark trousers: volume on volume stays calm in one colour.",
+        "Add small sunglasses: scale contrast."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Open long coat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Falls straight from the shoulder.",
+          "xPercent": 60,
+          "yPercent": 45
+        },
+        {
+          "number": "02",
+          "itemName": "Trouser belt buckle",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The waist anchor.",
+          "xPercent": 54,
+          "yPercent": 50
+        },
+        {
+          "number": "03",
+          "itemName": "Wide dark trouser",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Pooling at the shoe.",
+          "xPercent": 55,
+          "yPercent": 72
+        }
+      ],
+      "caption": "Wear the coat open and belt the trousers, not the coat."
+    },
+    {
+      "id": "volume-light-3",
+      "lookCode": "LOOK 03 // CITY",
+      "title": "Cream long coat, black turtleneck, cream trousers",
+      "genres": [
+        "EVERYDAY WEAR",
+        "WORK & CAFE"
+      ],
+      "heroImageUrl": "/images/looks/volume-light-3.jpg",
+      "width": 1100,
+      "height": 1650,
+      "photographerCredit": "Cemrecan Yurtman / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/W5bZKfaVyCY",
+      "photographerUrl": "https://unsplash.com/@cmrcn_",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "One long coat in a pale colour looks luxe.",
+        "Keep the layer underneath dark and slim.",
+        "Match the trousers to the coat."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Cream wool-look coat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Long and open at the front.",
+          "xPercent": 54,
+          "yPercent": 56
+        },
+        {
+          "number": "02",
+          "itemName": "Black turtleneck",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Slim base layer.",
+          "xPercent": 53,
+          "yPercent": 40
+        },
+        {
+          "number": "03",
+          "itemName": "Cream trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Same family as the coat.",
+          "xPercent": 50,
+          "yPercent": 75
+        }
+      ],
+      "caption": "One long coat in a pale colour looks luxe."
+    },
+    {
+      "id": "volume-light-4",
+      "lookCode": "LOOK 04 // COLD",
+      "title": "Big green coat, beanie, chunky boots",
+      "genres": [
+        "OUTDOOR & UTILITY",
+        "EVERYDAY WEAR"
+      ],
+      "heroImageUrl": "/images/looks/volume-light-4.jpg",
+      "width": 1100,
+      "height": 1690,
+      "photographerCredit": "Willian Justen de Vasconcellos / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/mg7wS6XeZvE",
+      "photographerUrl": "https://unsplash.com/@willianjusten",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "An oversized coat in a bright colour is the whole outfit.",
+        "Wear a beanie and chunky boots to match the volume.",
+        "Keep trousers narrow underneath."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Knit beanie",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Light grey, snug.",
+          "xPercent": 38,
+          "yPercent": 22
+        },
+        {
+          "number": "02",
+          "itemName": "Oversized green coat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Wide at the shoulder, long.",
+          "xPercent": 35,
+          "yPercent": 60
+        },
+        {
+          "number": "03",
+          "itemName": "Chunky boots",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Grip for wet pavements.",
+          "xPercent": 35,
+          "yPercent": 90
+        }
+      ],
+      "caption": "A bright, oversized coat can be the whole outfit."
+    },
+    {
+      "id": "volume-light-5",
+      "lookCode": "LOOK 05 // TRANSIT",
+      "title": "Long dark leather coat on a subway platform",
+      "genres": [
+        "STREETWEAR",
+        "OUTDOOR & UTILITY"
+      ],
+      "heroImageUrl": "/images/looks/volume-light-5.jpg",
+      "width": 1100,
+      "height": 1653,
+      "photographerCredit": "Jayson Hinrichsen / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/3hQNVgHerPc",
+      "photographerUrl": "https://unsplash.com/@jayson_hinrichsen",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Wear a long coat open, over a tee.",
+        "Leather in a muted dark tone goes with everything.",
+        "White sneakers keep it street."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Long dark coat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Reaches the shin.",
+          "xPercent": 46,
+          "yPercent": 55
+        },
+        {
+          "number": "02",
+          "itemName": "Loose dark trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Straight, easy.",
+          "xPercent": 46,
+          "yPercent": 72
+        },
+        {
+          "number": "03",
+          "itemName": "White sneakers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "The clean accent.",
+          "xPercent": 46,
+          "yPercent": 86
+        }
+      ],
+      "caption": "Wear a long coat open, over a tee."
+    },
+    {
+      "id": "volume-light-6",
+      "lookCode": "LOOK 06 // STREET",
+      "title": "Red duster coat and a pink blazer with grey wide trousers",
+      "genres": [
+        "STREETWEAR",
+        "NIGHT OUT"
+      ],
+      "heroImageUrl": "/images/looks/volume-light-6.jpg",
+      "width": 1100,
+      "height": 1467,
+      "photographerCredit": "Alessandro Santoro / Unsplash",
+      "photoSourceUrl": "https://unsplash.com/photos/6P_eJ2oBTxw",
+      "photographerUrl": "https://unsplash.com/@asantoro90",
+      "license": "Unsplash License (free to use)",
+      "treatment": "Reference look: a contemporary editorial photo that shows the trend being worn; not a runway image and not shot for this publication.",
+      "howToCarryIt": [
+        "Pick one loud coat and keep the rest quiet.",
+        "A long duster over wide trousers makes a tall line.",
+        "Colour-clash is fine when the shapes are simple."
+      ],
+      "hotspots": [
+        {
+          "number": "01",
+          "itemName": "Red duster coat",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Floor-length, light.",
+          "xPercent": 67,
+          "yPercent": 47
+        },
+        {
+          "number": "02",
+          "itemName": "Pink blazer",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Oversized and bright.",
+          "xPercent": 27,
+          "yPercent": 38
+        },
+        {
+          "number": "03",
+          "itemName": "Wide grey trousers",
+          "fabricSpec": "Seen in photo — not a label spec",
+          "stylingNote": "Full leg, flat shoes.",
+          "xPercent": 28,
+          "yPercent": 65
+        }
+      ],
+      "caption": "Pick one loud coat and keep everything else quiet."
+    }
+  ],
+  "triviaDrawer": {
+    "headline": "Big can feel like nothing.",
+    "quickRead": "The V&A's Penny Green coat of 1980 is charcoal quilted taffeta with velvet trim. The museum says its style comes from a man's fashionable day coat of the 1730s, and its interlined panels give form and warmth. The Met's choga, ca. 1803–56, is a wool man's coat in double interlocking twill tapestry weave with applied decorative braid. Both are large and wearable.",
+    "culturalIcons": [
+      "Penny Green, London (1980)",
+      "Choga, The Met (ca. 1803–56)"
+    ],
+    "archivalNote": "The Metropolitan Museum of Art, Acc. 24.123, Man's Coat (Choga), ca. 1803–56, wool and metal-wrapped thread, double interlocking twill tapestry weave, applied decorative braid; Gift of George L. Cheney, 1924 (Department of Islamic Art). Cross-reference: V&A T.263-1983 (Penny Green coat, 1980)."
+  },
+  "artifact": {
+    "title": "Man's Coat (Choga)",
+    "date": "ca. 1803–56",
+    "accessionNumber": "24.123",
+    "institution": "The Metropolitan Museum of Art",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/is/original/DP165251.jpg",
+    "width": 4000,
+    "height": 3602,
+    "objectUrl": "https://www.metmuseum.org/art/collection/search/447780",
+    "credit": "Public domain (Met Open Access). Gift of George L. Cheney, 1924"
+  },
+  "whyPlain": "An early call, made before next winter’s runway shows. FashionUnited’s menswear coverage and winter trend report both describe volume moving to the coat and shoulders, kept light to wear, and the big Paris fabric fair Première Vision reports performance features now hidden inside the cloth. We haven’t yet found a well-known person wearing this one."
+}

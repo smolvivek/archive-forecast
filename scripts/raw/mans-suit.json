@@ -1,0 +1,157 @@
+{
+  "keyword": "man's suit",
+  "met": [
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 81782,
+      "title": "Embroidered panels for a man's suit",
+      "date": "1780s",
+      "accessionNumber": "1982.290a–e",
+      "department": "European Sculpture and Decorative Arts",
+      "culture": "",
+      "artist": "",
+      "medium": "Silk embroidery on woven silk, satin stitch; stem stitch, knots and silk net",
+      "creditLine": "Purchase, Irene Lewisohn and Alice L. Crowley Bequests, 1982",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/original/DP367996.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/81782"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 223118,
+      "title": "Embroidery sample for a man’s suit",
+      "date": "1800–1815",
+      "accessionNumber": "36.90.12",
+      "department": "European Sculpture and Decorative Arts",
+      "culture": "",
+      "artist": "",
+      "medium": "Silk and metal thread on silk",
+      "creditLine": "Gift of The United Piece Dye Works, 1936",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/original/DP340601.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/223118"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 223119,
+      "title": "Embroidery sample for a man’s suit",
+      "date": "1800–1815",
+      "accessionNumber": "36.90.13",
+      "department": "European Sculpture and Decorative Arts",
+      "culture": "",
+      "artist": "",
+      "medium": "Silk embroidery on silk velvet",
+      "creditLine": "Gift of The United Piece Dye Works, 1936",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/original/DP340602.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/223119"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 223120,
+      "title": "Embroidery sample for a man’s suit",
+      "date": "1800–1815",
+      "accessionNumber": "36.90.14",
+      "department": "European Sculpture and Decorative Arts",
+      "culture": "",
+      "artist": "",
+      "medium": "Silk, metal and chenille thread on silk velvet",
+      "creditLine": "Gift of The United Piece Dye Works, 1936",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/original/DP342247.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/223120"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 223121,
+      "title": "Embroidery sample for a man’s suit",
+      "date": "1800–1815",
+      "accessionNumber": "36.90.15",
+      "department": "European Sculpture and Decorative Arts",
+      "culture": "",
+      "artist": "",
+      "medium": "Silk embroidery on silk velvet",
+      "creditLine": "Gift of The United Piece Dye Works, 1936",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/original/DP342248.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/223121"
+    },
+    {
+      "institution": "The Metropolitan Museum of Art",
+      "objectId": 223122,
+      "title": "Embroidery sample for a man’s suit",
+      "date": "1800–1815",
+      "accessionNumber": "36.90.16",
+      "department": "European Sculpture and Decorative Arts",
+      "culture": "",
+      "artist": "",
+      "medium": "Silk and metal thread on silk velvet",
+      "creditLine": "Gift of The United Piece Dye Works, 1936",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/original/DP340605.jpg",
+      "objectUrl": "https://www.metmuseum.org/art/collection/search/223122"
+    }
+  ],
+  "vam": [
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O1498010",
+      "title": "Man's suit",
+      "date": "2014",
+      "accessionNumber": "FE.156:1, 2-2019",
+      "artist": "Li, Wei",
+      "place": "Beijing",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2019MH2515/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O1498010/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O351585",
+      "title": "Suit",
+      "date": "ca. 1975",
+      "accessionNumber": "T.68-1983",
+      "artist": "Hall, Malcolm",
+      "place": "England",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2006BF2828/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O351585/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O84110",
+      "title": "Suit",
+      "date": "1964",
+      "accessionNumber": "T.181:1 to 3-1996",
+      "artist": "Hallbery (Mr.)",
+      "place": "Great Britain",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2006AT4913/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O84110/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O164966",
+      "title": "Teddy Boy Suit",
+      "date": "ca. 1972",
+      "accessionNumber": "T.564 to 566-1993",
+      "artist": "Amies, Edwin Hardy",
+      "place": "London",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2022NE2377/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O164966/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O78371",
+      "title": "Man's suit",
+      "date": "1880 - 1885",
+      "accessionNumber": "T.21:1, 2-2020",
+      "artist": "Unknown",
+      "place": "United Kingdom",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2006AL4812/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O78371/"
+    },
+    {
+      "institution": "Victoria and Albert Museum",
+      "objectId": "O351673",
+      "title": "Suit",
+      "date": "1964",
+      "accessionNumber": "T.287, 288-1994",
+      "artist": "Unknown",
+      "place": "United Kingdom",
+      "imageUrl": "https://framemark.vam.ac.uk/collections/2018LB9452/full/!1200,1200/0/default.jpg",
+      "objectUrl": "https://collections.vam.ac.uk/item/O351673/"
+    }
+  ]
+}
